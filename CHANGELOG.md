@@ -1,5 +1,18 @@
 # NIKEVERSE LORE ↔ GAME RECONCILIATION — CHANGELOG
 
+## Nolem's wall wakes against each newcomer (the in-world reason for the Harbinger group danger scale)
+
+**Owner ruling (Tier 0), 2026-11-27** - on the build repo's multi-Opus brainstorm and judge
+(`.tmp-burst/BRAINSTORM-2026-11-27-nolem-mob.md`, after the owner's idea that Nolem answers when a Harbinger is mobbed).
+The adopted reading keeps Nolem absent: the thick wall he built on a Corrupted soul on purpose, in advance, **wakes harder
+against each warm Collector who comes near**, so the waking scales with how many Collectors are near. It is the in-world
+reason for the game's group danger scale (a held Nike's blows +25% per extra party member, its HP scaled by party size).
+No motive, no new Nolem line ("Nearly." is not reused), no on-screen words, no sigil, Nolem never shown, and nothing said
+of how the wall wakes beyond this. **`CANON.md` §5.3 is amended** (after the 2026-11-20 kin block); `GAME_DELTAS.md` L13
+notes it. Recorded the same session in the build repo (`GAME_SPEC.md` §4.10.1 with the look, and the Harbinger build note)
+and the TESANA twin is regenerated. The Scourge rename (E1 THE OVERCLOCK, 2026-11-27) is game design only: no lore file
+names E1, so nothing here changes for it.
+
 ## The Void Terminus weather is "the Gossamer" on screen
 
 **Owner ruling (Tier 0), 2026-11-21** - "all recommended", on a 3-Opus naming consensus (2-1) in the build repo

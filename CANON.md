@@ -1336,6 +1336,27 @@ is never the voice that did the striking.
 > This narrows the line above for Harbingers only. A Harbinger IS still a Collector (§5.3), and every other wild
 > still wakes at its nearness. Game mechanics (seizing, the loss rule): `GAME_DELTAS.md` L13 and
 > `Nikeverse-mmo-rpg-from-scratch/docs/design/BATTLES-PROPOSAL-2026-11-19.md` ruling 7.
+>
+> ### ⭐ AMENDED — owner ruling, 2026-11-27. **NOLEM'S WALL WAKES AGAINST EACH NEWCOMER.**
+> The ruling, as the owner adopted it: *"Nolem's wall wakes against each newcomer."*
+>
+> A Corrupted Nike's wall is the thick one Nolem built on that soul **on purpose, in advance** (the 2026-08-02 block
+> above: *"a thing he did on purpose, to them, in advance"*). **Nolem is never present at the fight.** Nothing here is
+> him arriving, watching or answering: the wall is already on the soul, and it is the wall that wakes. It wakes the way
+> the film does — *"it is the stain that moves first"* (2026-09-29, above) and the hold *"RESISTS its own removal"*
+> (2026-08-02, above) — and **it wakes harder against each warm Collector who comes near.** One reaching hand meets the
+> wall; more reaching hands meet more of it. **The new canon: the waking scales with how many Collectors are near.**
+> A Harbinger wakes nothing (the kin line above); only warm Collectors count.
+>
+> In the game this is the in-world reading of a Harbinger's group danger scale: each extra Collector in its ring makes
+> the held Nike's blows land harder and its body hold out longer. It changes nothing above: **what attacks is still the
+> corruption, never the soul**, and the soul is never the aggressor.
+>
+> **What stays dark.** The wall is given no motive, no knowing and no intent, and none may be written: the canon says
+> only that it wakes. Nothing is told of how the wall was laid or how it wakes beyond this. There is no new line for
+> Nolem (*"Nearly."* stays his only approved line and is not used here), no word on screen, no sigil, and Nolem is never
+> shown. The look (a shimmering violet shell on the held Nike that never resolves into a shape, and the notice beat
+> replayed for each newcomer): `Nikeverse-mmo-rpg-from-scratch/docs/design/GAME_SPEC.md` §4.10.1.
 
 ---
 
