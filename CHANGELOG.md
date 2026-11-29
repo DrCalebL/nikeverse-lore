@@ -9,7 +9,7 @@ Nolem's dust lies no deeper on a wild great soul but **clings harder** (*"strong
 more corruption"*) and wakes harder as more Collectors come for it. A Corrupted soul's wall is the same dust laid thick
 and wakes the same way, harder still for its depth (*"as though jealous when more people approach"*), for **every
 Corrupted Nike, the five region Anchors included** (*"Yes the any corrupted Nike including four anchors gets stronger with
-more people"*). Scope: wild great souls only (Ultra Rares and below do not scale); Melon, Elbonzys and OG Nike carry no
+more people"*). Scope: wild Legendaries only (the dust still clings to a wild Ultra Rare and below but does not wake when Collectors approach); Melon, Elbonzys and OG Nike carry no
 dust (Melon's Reckoning grows with the Circle by *"his own resolve"*); fight pressure only (harder blows, a body that
 lasts longer), never more bodies or souls and never a change to the catch clock, head-start cap, IV floor, catch meter
 or phase count (a wild Legendary stays two-phase); the corruption-level axis, the 2026-11-27 "no motive, no knowing and

@@ -1234,8 +1234,10 @@ is never the voice that did the striking.
 > - ⚠ AMENDED (owner, 2026-11-29) — **Both are similes.** The dust wakes *as if* jealous, and so does the wall: it is
 >   that same dust laid thick, and its depth makes it wake harder still. *"As if jealous"* is how the waking reads,
 >   never a motive.
-> - ⚠ AMENDED (owner, 2026-11-29) — **Wild great souls only.** A wild Ultra Rare and below carries the ordinary film and does
->   not scale; a Corrupted one is walled like any other.
+> - ⚠ AMENDED (owner, 2026-11-29) — **Wild Legendaries only.** Only a wild Legendary's dust wakes harder when Collectors come. The dust
+>   still clings to a wild Ultra Rare and below, but it does not wake when Collectors approach; a Corrupted one is
+>   walled like any other (owner, verbatim: *"only wild legendaries get the stronger power up when more collectors come.
+>   but dust still clings to ultra rares. it just doesn't wake up when collectors approach"*).
 > - ⚠ AMENDED (owner, 2026-11-29) — **Three carry no dust at all.** **Melon** refused the numbing; **Elbonzys** never
 >   fell; **OG Nike** is never fought, so no dust ever wakes on him, even after the Coming Storm. Melon's Reckoning grows with the Circle by *"his own resolve"* (owner,
 >   verbatim), never by dust.
