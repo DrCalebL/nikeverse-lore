@@ -1,5 +1,24 @@
 # NIKEVERSE LORE ↔ GAME RECONCILIATION — CHANGELOG
 
+## The dust clings harder to great souls and wakes as if jealous; the wall wakes the same way for every Corrupted Nike
+
+**Owner ruling (Tier 0), 2026-11-29** - starting from *"I think Nolem doesn't actively guard legendaries, but his dust
+gets jealous when we are aiming to bond with a power like a legendary"*, refined with him: the jealousy is a simile
+(*"as if jealous"*, his pick) and the dust has no claim over any Nike (never guards, owns, keeps, holds or shares one).
+Nolem's dust lies no deeper on a wild great soul but **clings harder** (*"stronger attraction strength but not causing
+more corruption"*) and wakes harder as more Collectors come for it. A Corrupted soul's wall is the same dust laid thick
+and wakes the same way, harder still for its depth (*"as though jealous when more people approach"*), for **every
+Corrupted Nike, the four Anchors included** (*"Yes the any corrupted Nike including four anchors gets stronger with
+more people"*). Scope: wild great souls only (Ultra Rares and below do not scale); Melon, Elbonzys and OG Nike carry no
+dust (Melon's Reckoning grows with the Circle by *"his own resolve"*); fight pressure only (harder blows, a body that
+lasts longer), never more bodies or souls and never a change to the catch clock, head-start cap, IV floor, catch meter
+or phase count (a wild Legendary stays two-phase); the corruption-level axis, the 2026-11-27 "no motive, no knowing and
+no intent" and the Harbinger set-apart (deliberate wall, violet shell, the person who brings the Nike, the kin rule) are
+unchanged. **`CANON.md` §5.3 is amended** in two places: the numbing continuum (2026-08-02 block) carries the approved
+line, the in-game short line and the scope notes, and the 2026-11-27 wall-waking block now says it covers every
+Corrupted Nike. `GAME_DELTAS.md` L13 notes it. Open on the build side: `GAME_SPEC.md`'s raid-format table still lists
+OG Nike in the `legendary_siege` set, though canon says he is never fought.
+
 ## Nolem's wall wakes against each newcomer (the in-world reason for the Harbinger group danger scale)
 
 **Owner ruling (Tier 0), 2026-11-27** - on the build repo's multi-Opus brainstorm and judge

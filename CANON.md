@@ -1213,6 +1213,43 @@ is never the voice that did the striking.
 > dusting would be two-phase like any wild. Game mechanics: `GAME_SPEC.md` §4.5.1 (wild) / §4.6 (the Corrupted
 > catch — the Vulnerability Window).
 >
+> **⚠ AMENDED (owner, 2026-11-29). THE DUST CLINGS HARDER TO GREAT SOULS, AND WAKES AS IF JEALOUS.** Owner, verbatim:
+> *"I think Nolem doesn't actively guard legendaries, but his dust gets jealous when we are aiming to bond with a power
+> like a legendary"*, refined with him so the jealousy is a simile, *"as if jealous"* (his pick); and *"Clings harder
+> doesn't mean higher corruption. Just means stronger attraction strength but not causing more corruption."* On the
+> wall: *"Corrupted legendaries wall is the same dust just thicker into a wall I would have thought"* and *"Matches lore
+> as the wall of corruption is deep enough to definitely wake as though jealous when more people approach"*. The
+> approved canon line:
+>
+> *"Nolem's dust lies no deeper on a wild great soul than on any other, but it clings harder: a stronger grip, never
+> more corruption. When Collectors come for one it wakes harder, as if jealous; the more who come, the more of it
+> wakes. A Corrupted soul's wall is that same dust, laid thick, and it wakes the same way — every Corrupted Nike, the
+> four Anchors included. Still the corruption, never the soul."*
+>
+> In-game short line: *"The dust clings hardest to great souls, and wakes as if jealous when Collectors come for them."*
+>
+> - ⚠ AMENDED (owner, 2026-11-29) — **The dust has no claim over any Nike.** It never guards, owns, keeps, holds or
+>   shares one, and no voice may say it does (owner, verbatim: *"Don't say guarding … Makes the dust sound like it has
+>   claim over Nikes. It does not. It just clings harder to powerful souls and wakes in jealousy when reached."*).
+> - ⚠ AMENDED (owner, 2026-11-29) — **Both are similes.** The dust wakes *as if* jealous, and so does the wall: it is
+>   that same dust laid thick, and its depth makes it wake harder still. *"As if jealous"* is how the waking reads,
+>   never a motive.
+> - ⚠ AMENDED (owner, 2026-11-29) — **Wild great souls only.** Ultra Rares and below carry the ordinary film and do
+>   not scale.
+> - ⚠ AMENDED (owner, 2026-11-29) — **Three carry no dust at all.** **Melon** refused the numbing; **Elbonzys** never
+>   fell; **OG Nike** is never fought. Melon's Reckoning grows with the Circle by *"his own resolve"* (owner,
+>   verbatim), never by dust.
+> - ⚠ AMENDED (owner, 2026-11-29) — **The waking shows only as fight pressure:** harder blows and a body that lasts
+>   longer. It never adds bodies or souls, and never changes the catch clock, the head-start cap, the IV floor, the
+>   catch meter or the phase count — **a wild Legendary stays two-phase** (above).
+> - ⚠ AMENDED (owner, 2026-11-29) — **The axis is unchanged.** *"Its axis is the CORRUPTION LEVEL — never rarity"*
+>   (above) stands: clinging is grip, not depth, so a great soul carries no more corruption than any other wild.
+> - ⚠ AMENDED (owner, 2026-11-29) — **Still no motive.** *"No motive, no knowing and no intent"* (the 2026-11-27 block
+>   below) still binds the wall, and the simile gives the dust none.
+> - ⚠ AMENDED (owner, 2026-11-29) — **A Harbinger's fight stays set apart** from a wild great soul's by the deliberate
+>   wall, the violet shell, the person who brings the Nike, and the kin rule (the 2026-11-20 and 2026-11-27 blocks
+>   below).
+>
 > **The film RESISTS its own removal — and that resistance is why a wild fights back.** The numbing is not inert.
 > Reaching a soul means first outlasting the hold that fights to keep it, which is **"connection is RESISTANCE"
 > (the box above) seen from the corruption's side** — the same law that lets Nolem *"corrupt Nikes mid-battle, on
@@ -1357,6 +1394,15 @@ is never the voice that did the striking.
 > Nolem (*"Nearly."* stays his only approved line and is not used here), no word on screen, no sigil, and Nolem is never
 > shown. The look (a shimmering violet shell on the held Nike that never resolves into a shape, and the notice beat
 > replayed for each newcomer): `Nikeverse-mmo-rpg-from-scratch/docs/design/GAME_SPEC.md` §4.10.1.
+>
+> **⚠ AMENDED (owner, 2026-11-29). THIS COVERS EVERY CORRUPTED NIKE — THE FOUR ANCHOR CORRUPTED NIKES INCLUDED.** Owner,
+> verbatim: *"Yes the any corrupted Nike including four anchors gets stronger with more people"*. The waking above is not
+> a Harbinger's held Nike's alone: every Corrupted Nike's wall wakes harder against each warm Collector who comes near.
+> That wall is the dust of the numbing continuum laid thick (the 2026-11-29 block in the 2026-08-02 continuum, above:
+> *"A Corrupted soul's wall is that same dust, laid thick, and it wakes the same way"*), and its depth makes it wake
+> harder still, *"as though jealous when more people approach"* (owner, verbatim). ⚠ **"No motive, no knowing and no
+> intent" (above) still holds:** *as though jealous* is how its waking reads, not a motive. A Harbinger still wakes
+> nothing (the kin line), and the waking is still fight pressure only (the 2026-11-29 block, above).
 
 ---
 
