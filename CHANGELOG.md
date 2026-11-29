@@ -8,7 +8,7 @@ gets jealous when we are aiming to bond with a power like a legendary"*, refined
 Nolem's dust lies no deeper on a wild great soul but **clings harder** (*"stronger attraction strength but not causing
 more corruption"*) and wakes harder as more Collectors come for it. A Corrupted soul's wall is the same dust laid thick
 and wakes the same way, harder still for its depth (*"as though jealous when more people approach"*), for **every
-Corrupted Nike, the four Anchors included** (*"Yes the any corrupted Nike including four anchors gets stronger with
+Corrupted Nike, the five region Anchors included** (*"Yes the any corrupted Nike including four anchors gets stronger with
 more people"*). Scope: wild great souls only (Ultra Rares and below do not scale); Melon, Elbonzys and OG Nike carry no
 dust (Melon's Reckoning grows with the Circle by *"his own resolve"*); fight pressure only (harder blows, a body that
 lasts longer), never more bodies or souls and never a change to the catch clock, head-start cap, IV floor, catch meter

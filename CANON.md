@@ -1224,7 +1224,7 @@ is never the voice that did the striking.
 > *"Nolem's dust lies no deeper on a wild great soul than on any other, but it clings harder: a stronger grip, never
 > more corruption. When Collectors come for one it wakes harder, as if jealous; the more who come, the more of it
 > wakes. A Corrupted soul's wall is that same dust, laid thick, and it wakes the same way — every Corrupted Nike, the
-> four Anchors included. Still the corruption, never the soul."*
+> five region Anchors included. Still the corruption, never the soul."*
 >
 > In-game short line: *"The dust clings hardest to great souls, and wakes as if jealous when Collectors come for them."*
 >
@@ -1234,10 +1234,10 @@ is never the voice that did the striking.
 > - ⚠ AMENDED (owner, 2026-11-29) — **Both are similes.** The dust wakes *as if* jealous, and so does the wall: it is
 >   that same dust laid thick, and its depth makes it wake harder still. *"As if jealous"* is how the waking reads,
 >   never a motive.
-> - ⚠ AMENDED (owner, 2026-11-29) — **Wild great souls only.** Ultra Rares and below carry the ordinary film and do
->   not scale.
+> - ⚠ AMENDED (owner, 2026-11-29) — **Wild great souls only.** A wild Ultra Rare and below carries the ordinary film and does
+>   not scale; a Corrupted one is walled like any other.
 > - ⚠ AMENDED (owner, 2026-11-29) — **Three carry no dust at all.** **Melon** refused the numbing; **Elbonzys** never
->   fell; **OG Nike** is never fought. Melon's Reckoning grows with the Circle by *"his own resolve"* (owner,
+>   fell; **OG Nike** is never fought, so no dust ever wakes on him, even after the Coming Storm. Melon's Reckoning grows with the Circle by *"his own resolve"* (owner,
 >   verbatim), never by dust.
 > - ⚠ AMENDED (owner, 2026-11-29) — **The waking shows only as fight pressure:** harder blows and a body that lasts
 >   longer. It never adds bodies or souls, and never changes the catch clock, the head-start cap, the IV floor, the
@@ -1395,7 +1395,7 @@ is never the voice that did the striking.
 > shown. The look (a shimmering violet shell on the held Nike that never resolves into a shape, and the notice beat
 > replayed for each newcomer): `Nikeverse-mmo-rpg-from-scratch/docs/design/GAME_SPEC.md` §4.10.1.
 >
-> **⚠ AMENDED (owner, 2026-11-29). THIS COVERS EVERY CORRUPTED NIKE — THE FOUR ANCHOR CORRUPTED NIKES INCLUDED.** Owner,
+> **⚠ AMENDED (owner, 2026-11-29). THIS COVERS EVERY CORRUPTED NIKE — THE FIVE REGION ANCHOR CORRUPTED NIKES (NINJA, VIKING, NIKE TYSON, GLADIATOR, CYBERPUNK) INCLUDED.** Owner,
 > verbatim: *"Yes the any corrupted Nike including four anchors gets stronger with more people"*. The waking above is not
 > a Harbinger's held Nike's alone: every Corrupted Nike's wall wakes harder against each warm Collector who comes near.
 > That wall is the dust of the numbing continuum laid thick (the 2026-11-29 block in the 2026-08-02 continuum, above:
