@@ -500,3 +500,57 @@ roadmap B-9, L-25), including the extra that Nolem's promise was a lie Melon saw
 **Why:** "he embraced it" read the numbing as accepted, which contradicts §1.3's *entirely uncorrupted*; a vote that
 "determines fate" would let a realm sentence a soul and would feed a personal ending from realm state; and a fear shown
 early, under pressure, spends the one confession the Reckoning is built to earn.
+
+---
+
+## A-21 · "Legendaries never rise from grass", and the rotation for every Legendary (archived 2026-12-07)
+
+**Was** (`CANON.md` §1.3, the 2026-09-29 constants block, verbatim):
+
+> - **The twenty-seven *of the Shattering*.** The great souls the reserved dimensions hold back (Legendary-rarity
+>   forms) are not among the twenty-seven: they rank with the rest of the 5,555 in the Absolute Order (§1.1); *one
+>   Legendary walks with you* applies to them; they are account-bound; and they never rise from grass — they stand in
+>   the open, as Legendaries do.
+
+(`CANON.md` §1.6 item 3, verbatim): *"3. **The twenty-seven of the Shattering** (B-3). Great souls rank with the rest
+of the 5,555; one Legendary walks with you applies to them; they are account-bound; they never rise from grass."*
+
+(`characters/legendary-nikes/index.json`, `expansionNote`, the closing clause, verbatim): *"…they are account-bound;
+and they never rise from grass. ⤷ the old note archived: ARCHIVE.md §A-9."*
+
+(`CHANGELOG.md`, the 2026-09-29 wild entry, recorded build mechanics, verbatim): *"Legendaries never rise from grass:
+they stand in the open under their story gates."*
+
+(build repo `docs/design/story/proposals/2026-09-29-DECISIONS-LOG.md`, D2, verbatim): *"D2. Legendaries NEVER rise
+from grass; they stand in the open under canon's story/anchor gates (19 hidden + 27 named) and a known published
+rotation (e.g. the ratified 72 h cycle), with an omen."*
+
+(build repo `docs/design/GAME_SPEC.md` §4.10.2, verbatim): *"**Legendaries NEVER rise from grass** (D2)."* · §4.10.4,
+"Where they stand", verbatim: *"Legendaries **never rise from grass**. They stand in the open under canon's **story
+and anchor gates** (the 19 hidden Act-2 Legendaries and the 27 named, §3.9 / §7.3 item 3 — gates unchanged), on a
+**known, published rotation** (e.g. the ratified 72 h cycle, §7.4) and announced by an **omen**."* · §3.9, the
+Legendary Nikes row: *"they are account-bound, and they never rise from grass"* · §3.9 roster rules: *"(d) they never
+rise from grass — they stand in the open like Legendaries."*
+
+**Now:** all twenty-seven of the Shattering are of the story and keep all of that: their story and anchor gates (and,
+in the build, their rotation and omen). No Legendary is yet ruled wild (owner: *"we will get to it as we build the
+storyline"*). The rule stands for the day one is: a wild Legendary rises only from wild grass in its own home region,
+with an epic warning, and meeting one is the grass's luck, not a rotation. Until one is ruled, no Legendary rises from
+grass. (`CANON.md` §1.3, the 2026-12-07 block; §1.6 item 3.)
+
+**Ruling:** owner, 2026-12-07 — *"no wild legendaries should rise from wild grass only. unless they are part of the
+storyline"*; asked whether it rises only in its own home region, *"yes"*; asked whether its rise gets an epic warning,
+*"yes, make it an epic warning"*; *"Yes to both"* to the three-way canon change; then *"corrupted ones will always be
+part of storyline so they don't rise from grass. i guess that does leave the wild list empty?"* and *"elbonzys, OG
+nike and Melon aren't corrupted right and they are all storyline"*; then *"okay we keep it. there will be more
+legendaries in future anyway and some can be wild. but like in discord game, a few legendaries are wild"*; and last
+*"in terms of which legendary is wild and which is corrupted we can still decide when storyline gets ironed out. for
+now, we put 24 corrupted 3 not and no wild"* (build repo
+`docs/design/world/wild-visibility-2026-12-07/OWNER-RULINGS.md` R8-R17). The warning's look, its reach and the stay
+and rest timers were ruled afterwards (*"yes to 2,3,4"*, R18); they are game mechanics and live in the build repo's
+`GAME_SPEC.md` §4.10.7, not in this lore.
+
+**Why:** the owner wants the world more alive and the wild a place of chance. A known rotation made every Legendary a
+timetable, and a timetable is something you look up, not something you meet. A story beat has to be findable, so every
+Legendary of the story keeps its rotation. This is a plain reversal for any wild Legendary: the reading of
+2026-09-28/29 that every Legendary is on a known rotation and never left to luck now binds story Legendaries only.

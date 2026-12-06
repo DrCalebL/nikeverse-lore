@@ -1,5 +1,49 @@
 # NIKEVERSE LORE ↔ GAME RECONCILIATION — CHANGELOG
 
+## Every Legendary of the story keeps its post; a grass-risen Legendary, when one is ruled, rises only from the grass of its own home; some wild Nikes are seen before they wake
+
+**Owner rulings (Tier 0), 2026-12-06 → 2026-12-07** - *"no wild legendaries should rise from wild grass only. unless
+they are part of the storyline"*; on four follow-ups, *"1. we will get to it as we build the storyline. 2. yes, make
+it an epic warning 3. in its own home region yes 4. yes"*; *"Yes to both"* (the five picks and the three-way canon
+change); then *"corrupted ones will always be part of storyline so they don't rise from grass. i guess that does leave
+the wild list empty?"* and *"elbonzys, OG nike and Melon aren't corrupted right and they are all storyline"*; then
+*"okay we keep it. there will be more legendaries in future anyway and some can be wild. but like in discord game, a
+few legendaries are wild"*; and last *"in terms of which legendary is wild and which is corrupted we can still decide
+when storyline gets ironed out. for now, we put 24 corrupted 3 not and no wild"*. **This reverses the 2026-09-28/29
+rule that no Legendary rises from grass** (D2, recorded in the 2026-09-29 wild entry below) for grass-risen
+Legendaries only. **All twenty-seven of the Shattering are of the story**: the twenty-four who fell, and Melon,
+Elbonzys and OG Nike; each stands where its story places it, under its story and anchor gates. **No Legendary is yet
+ruled to rise from the grass** (*"we will get to it as we build the storyline"*): that list is empty until the
+storyline rules it. The rule is in place for that day: a grass-risen Legendary rises only from wild grass in its own
+home region, with an epic warning, and its rise is marked so others may come to it. Until one is ruled, no Legendary
+rises from grass. The reading of 2026-09-28/29 that every Legendary is on a known rotation and never left to luck now
+binds story Legendaries only. **`CANON.md` §1.3 is amended** (the great-souls bullet, and a new 2026-12-07 block) and
+**§1.6 item 3**; `characters/legendary-nikes/index.json` `expansionNote` is reworded; the superseded text is in
+**`ARCHIVE.md` §A-21**; `GAME_DELTAS.md` **O8** records it. The owner later ruled the warning's look, its reach and
+the stay and rest timers (*"yes to 2,3,4"*); those are game mechanics and are recorded in the build repo only.
+
+**Unchanged:** one Legendary walks with you; a wild-type Legendary, wherever it stands, carries only the dusting and
+is two-phase, and its dust wakes harder as more come, as fight pressure only (§5.3, 2026-11-29); one life per
+qualifier (§1.2.2); the head-start; the weekly prestige cap; the canon line *"the Nolem in it wakes when a Collector
+comes near"*; First Light is *"seen as the soul rises"*; every `encounter*` field in
+`characters/legendary-nikes/index.json` (drafts, CLAUDE.md rule 9).
+
+**Recorded (build mechanics, GAME_SPEC §4.10.7)** — design rules the build carries; not written into `CANON.md`:
+- **Some wild Nikes are now seen before they wake.** Common, Uncommon and Rare wild Nikes may live visibly in or at the
+  edge of wild grass, grazing, napping and hopping, seen only within about 45 m. When one notices a Collector it shows
+  "?" then "!" and comes out of the grass in plain sight. The hidden rise beside you stays the main way to meet a wild
+  soul. The 2026-09-29 record *"they are not waiting at places everyone knows"* still holds: a seen one lives only
+  minutes and is never seen from afar.
+- **Ultra Rares, First Light Nikes and grass-risen Legendaries are never seen before they rise** (canon: First Light
+  is *"seen as the soul rises"*).
+- **A melee wild that cannot reach anyone in its fight for 5 s gives up and sinks back into the grass**, with no reward.
+- **Small life that is not a Nike** (birds, butterflies, little creatures) fills the far fields. It is never a Nike and
+  tells nothing.
+- **Story Legendaries standing in the open can be seen from far off, like a landmark.** A grass-risen Legendary is
+  never seen before it rises and is never announced; its rise is a great body standing up, never a sign of the dust.
+
+Recorded the same session in the build repo (`GAME_SPEC.md` §4.10 / §4.10.4 / §4.10.7) and the TESANA twin.
+
 ## The dust clings harder to great souls and wakes as if jealous; the wall wakes the same way for every Corrupted Nike
 
 **Owner ruling (Tier 0), 2026-11-29** - starting from *"I think Nolem doesn't actively guard legendaries, but his dust

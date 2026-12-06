@@ -473,8 +473,32 @@ Prime released at ninety-nine hundredths.
 >   among the eight.
 > - **The twenty-seven *of the Shattering*.** The great souls the reserved dimensions hold back (Legendary-rarity
 >   forms) are not among the twenty-seven: they rank with the rest of the 5,555 in the Absolute Order (§1.1); *one
->   Legendary walks with you* applies to them; they are account-bound; and they never rise from grass — they stand in
->   the open, as Legendaries do.
+>   Legendary walks with you* applies to them; they are account-bound; and they are met as every Legendary is met (the
+>   2026-12-07 block below). ⚠ AMENDED (owner, 2026-12-07) — *"they never rise from grass — they stand in the open, as
+>   Legendaries do"* · ⤷ archived: ARCHIVE.md §A-21.
+
+> ⚠ **AMENDED (owner, 2026-12-07). EVERY LEGENDARY OF THE STORY STANDS WHERE ITS STORY PLACES IT; A GRASS-RISEN
+> LEGENDARY RISES ONLY FROM THE GRASS OF ITS OWN HOME REGION, WITH AN EPIC WARNING.** Owner, verbatim: *"no wild
+> legendaries should rise from wild grass only. unless they are part of the storyline"*; asked whether it rises only
+> in its own home region, *"yes"*; then *"corrupted ones will always be part of storyline so they don't rise from
+> grass. i guess that does leave the wild list empty?"* and *"elbonzys, OG nike and Melon aren't corrupted right and
+> they are all storyline"*; then *"okay we keep it. there will be more legendaries in future anyway and some can be
+> wild. but like in discord game, a few legendaries are wild"*; and last, *"in terms of which legendary is wild and
+> which is corrupted we can still decide when storyline gets ironed out. for now, we put 24 corrupted 3 not and no
+> wild"*. So **all twenty-seven of the Shattering are of the story**: the twenty-four who fell, and Melon, Elbonzys
+> and OG Nike. None of them rises from grass; each stands where its story places it, under its story and anchor gates.
+> The 2026-09-28 rule that no Legendary rises from grass is reversed only for grass-risen ones (⤷ archived: ARCHIVE.md
+> §A-21). **No Legendary is yet ruled to rise from the grass** (owner: *"we will get to it as we build the
+> storyline"*): that list is empty until the storyline rules it, and which Legendaries are story and which are
+> grass-risen is decided then. The rule is in place for that day: a grass-risen Legendary rises only from wild grass
+> in its own home region, with an epic warning, and meeting one is the grass's luck, not a rotation. Until one is
+> ruled, no Legendary rises from grass.
+>
+> Nothing else moves. *One Legendary walks with you.* A wild-type (uncorrupted) Legendary, wherever it stands, carries
+> only the dusting and is two-phase; its dust wakes harder as more Collectors come (§5.3, unchanged). A Legendary met
+> by many mints one life per qualifier (§1.2.2). A grass-risen Legendary's rising is marked so others may come to it;
+> that mark belongs to the soul's rising, never to the dust. Game mechanics (the rise, its warning, the odds):
+> `Nikeverse-mmo-rpg-from-scratch/docs/design/GAME_SPEC.md` §4.10.7.
 
 **In the Echo Era, twenty-four of the twenty-seven Legendaries have fallen to corruption. Three have not, and they
 are three different things — never collapse them into one.** Melon chose Nolem while entirely uncorrupted. Elbonzys
@@ -561,7 +585,8 @@ Vesper's identity (L-19) and the name rights of Cardano and Satoshi (D71).
 2. **Eight dimensions of the Echo Era** (B-1). The reserved dimensions open after the Seat; they are named and
    reachable and are never counted among the eight.
 3. **The twenty-seven of the Shattering** (B-3). Great souls rank with the rest of the 5,555; one Legendary walks
-   with you applies to them; they are account-bound; they never rise from grass.
+   with you applies to them; they are account-bound; they are met as every Legendary is met (§1.3, the
+   2026-12-07 block). ⚠ AMENDED (owner, 2026-12-07) — *"they never rise from grass"* · ⤷ archived: ARCHIVE.md §A-21.
 4. **Twenty-four fell, in the Echo Era** (L-3). The count is dated: in the Coming Storm OG Nike becomes the
    twenty-fifth (item 34).
 
