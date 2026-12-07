@@ -705,8 +705,8 @@ Vesper's identity (L-19) and the name rights of Cardano and Satoshi (D71).
     never changes history and ends at the door of the numbing. **The comics own the Long Silence:** a game may
     remember its ratified facts at any time and dramatizes one of its scenes only after that era's comic ships, or
     with the owner's mark. No per-realm outcome ever becomes comic canon. **The owner's mark, 2026-12-07 — the
-    First Watch:** the fitness game is the Echo Era's prequel, set only in **the Convergence** (about 2900–3000), and
-    may dramatize it before that era's comic ships. Its hero is one of the first new Collectors, with **Fire Nike**
+    fitness prequel:** the fitness game is the Echo Era's prequel, set only in **the Convergence** (about 2900–3000), and
+    may dramatize it before that era's comic ships. Its hero is one of the first new Collectors (its cast is **the Walkers**), with **Fire Nike**
     (a common form, `FIRE041`, not a Legendary) as their Nike; the hero's bond with Fire is **never a Reach-Back**,
     which stays the Echo Era's (§1.4). **Hub Charles stays off screen** (item 30): Charles AI is its guide, and the
     relay to a Hub Charles who is never seen or heard. It is lived time, not a Remembering and not travel: it changes

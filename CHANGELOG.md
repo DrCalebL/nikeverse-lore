@@ -1,6 +1,6 @@
 # NIKEVERSE LORE ↔ GAME RECONCILIATION — CHANGELOG
 
-## The fitness game becomes the Echo Era's prequel, set in the Convergence ("The First Watch")
+## The fitness game becomes the Echo Era's prequel, set in the Convergence (its cast: the Walkers)
 
 **Owner rulings (Tier 0), 2026-12-07**, on a three-mind brainstorm (*"Yes to all"*, relayed from the fitness
 session): the fitness game stops retelling the Echo Era and becomes its **prequel, set only in the Convergence**
