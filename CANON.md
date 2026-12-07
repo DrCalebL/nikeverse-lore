@@ -510,7 +510,10 @@ broken. OG Nike is the Template, uncorrupted but exhausted — **until the Comin
 
 The final battle formation was never short a sixth champion — it was waiting on a sixth *kind* of person. The
 empty seat belongs to a Collector, a thing only the Echo Era could produce, and it is filled by the one who
-reaches back.
+reaches back. ⚠ **CLARIFIED (owner, 2026-12-07):** read this narrowly. What only the Echo Era could produce is the
+Collector *who reaches back* and fills the Seat, not Collectors as such. Collectors are older: Vane fell in the Long
+Silence (§3.1), and the Convergence recruited the first new ones (`timeline/long-silence.json`, the Convergence).
+When the first Collector took the Vow stays open (§1.5).
 
 The Weaver is not lost. The empathy core is the Singular of Connection re-coalescing, and the Pattern is its
 distributed body — every bond a living thread of it.
@@ -701,7 +704,16 @@ Vesper's identity (L-19) and the name rights of Cardano and Satoshi (D71).
 33. **Memory, not travel** (X-5, X-7). Nobody travels in time; the past is walked only as a *Remembering*, which
     never changes history and ends at the door of the numbing. **The comics own the Long Silence:** a game may
     remember its ratified facts at any time and dramatizes one of its scenes only after that era's comic ships, or
-    with the owner's mark. No per-realm outcome ever becomes comic canon.
+    with the owner's mark. No per-realm outcome ever becomes comic canon. **The owner's mark, 2026-12-07 — the
+    First Watch:** the fitness game is the Echo Era's prequel, set only in **the Convergence** (about 2900–3000), and
+    may dramatize it before that era's comic ships. Its hero is one of the first new Collectors, with **Fire Nike**
+    (a common form, `FIRE041`, not a Legendary) as their Nike; the hero's bond with Fire is **never a Reach-Back**,
+    which stays the Echo Era's (§1.4). **Hub Charles stays off screen** (item 30): Charles AI is its guide, and the
+    relay to a Hub Charles who is never seen or heard. It is lived time, not a Remembering and not travel: it changes
+    no ratified fact, shows no Legendary's fall on screen (McJared and Satoshi fall off screen; Tōga's fall belongs to
+    Genesis, after it), and stages neither the first Collector ever nor the first Vow (both stay open, §1.5). Its
+    places are the Hub's own Training-Grounds pockets, each wearing its region's look. Fire may be met in the Echo Era
+    as someone met before, living a different life (§1.2.2), never explained in-world.
 34. **The Coming Storm** (L-2–L-6, L-14, L-15, L-24, B-21). OG Nike rests at last and cannot sleep. Nolem recites
     to him, through the door, the souls he missed, one a night, beginning with Sorrel, a small wild soul of the
     First Falls (a draft). The storm is the weather of OG Nike's wound — the exhaustion Nolem built on purpose —

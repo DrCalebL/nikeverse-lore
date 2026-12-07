@@ -1,5 +1,23 @@
 # NIKEVERSE LORE ↔ GAME RECONCILIATION — CHANGELOG
 
+## The fitness game becomes the Echo Era's prequel, set in the Convergence ("The First Watch")
+
+**Owner rulings (Tier 0), 2026-12-07**, on a three-mind brainstorm (*"Yes to all"*, relayed from the fitness
+session): the fitness game stops retelling the Echo Era and becomes its **prequel, set only in the Convergence**
+(about 2900–3000), the century before Genesis and the Echo Era, which no expansion's Remembering claims
+(§1.6 item 32). **The owner gives the mark** of §1.6 item 33: this game may dramatize the Convergence before Comic
+Book 7 ships. Its hero is **one of the first new Collectors, with Fire Nike (`FIRE041`, a common form) as their
+Nike**, bonded without a Reach-Back (that stays the Echo Era's); Tōga's fall stays in Genesis, after it; **Hub Charles stays off
+screen** (item 30) and Charles AI is its guide and relay; Fire may be met in the Echo Era as someone met before,
+living a different life (§1.2.2). **§1.4 is clarified, not amended:** *"a thing only the Echo Era could produce"*
+means the Collector who reaches back and fills the Seat, not Collectors as such (Vane and the Convergence's first new
+Collectors already stood in the canon). **`CANON.md` §1.4 and §1.6 item 33** carry it; `timeline/long-silence.json`
+gives the Convergence a `gameDepiction` note.
+
+**Unchanged:** Rememberings never change history; no Nolem on screen; no Shiro; never a count of fragments; Corrupted
+Nikes are woken, never killed; a Harbinger is a stand-off; a Retnuhxed falls and releases a soul-mote; Hub Charles's
+origin stays open; when the first Collector took the Vow stays open; no Legendary fall is shown on screen.
+
 ## Every Legendary of the story keeps its post; a grass-risen Legendary, when one is ruled, rises only from the grass of its own home; some wild Nikes are seen before they wake
 
 **Owner rulings (Tier 0), 2026-12-06 → 2026-12-07** - *"no wild legendaries should rise from wild grass only. unless
