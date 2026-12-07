@@ -714,8 +714,9 @@ Vesper's identity (L-19) and the name rights of Cardano and Satoshi (D71).
     Genesis, after it), and stages neither the first Collector ever nor the first Vow (both stay open, §1.5). Its
     places are the Hub's own Training-Grounds pockets, each wearing its region's look. Fire may be met in the Echo Era
     as someone met before, living a different life (§1.2.2), never explained in-world. **The Long Walker** (owner, 2026-12-07), a Walker heard only on the
-    prequel's relay, out on the far roads, **is the Hub's Lamplighter** about fifteen years later: a human who lived
-    on, never a Reach-Back. Its title is **Nikeverse: Darkness Rising** (owner, 2026-12-07), always with the
+    prequel's relay, out on the far roads, **is the Hub's lamp-keeper** about fifteen years later: a human who lived
+    on, never a Reach-Back. The Hub calls him **the Long Walker** too (owner, 2026-12-07), so players know he is the
+    same man; "the Lamplighter" is retired as his name. Its title is **Nikeverse: Darkness Rising** (owner, 2026-12-07), always with the
     "Nikeverse:" prefix.
 34. **The Coming Storm** (L-2–L-6, L-14, L-15, L-24, B-21). OG Nike rests at last and cannot sleep. Nolem recites
     to him, through the door, the souls he missed, one a night, beginning with Sorrel, a small wild soul of the

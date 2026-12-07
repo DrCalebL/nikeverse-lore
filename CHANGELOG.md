@@ -1,6 +1,9 @@
 # NIKEVERSE LORE ↔ GAME RECONCILIATION — CHANGELOG
 
-## The Long Walker is the Hub's Lamplighter
+## The Long Walker is the Hub's lamp-keeper, and keeps his name there
+
+**Then, the same day:** the Hub calls him **the Long Walker** too (*"call the hub guy the Long Walker too so people know
+it's the same guy"*); "the Lamplighter" is retired as his name.
 
 **Owner ruling (Tier 0), 2026-12-07** (*"yes okay same guy"*, relayed from the fitness session): the Long Walker,
 a Walker heard only on the fitness prequel's relay, out on the far roads, **is the MMO Hub's Lamplighter** about
