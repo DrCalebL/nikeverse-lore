@@ -5,7 +5,8 @@
 **Owner ruling (Tier 0), 2026-12-07** (*"yes okay same guy"*, relayed from the fitness session): the Long Walker,
 a Walker heard only on the fitness prequel's relay, out on the far roads, **is the MMO Hub's Lamplighter** about
 fifteen years later: a human who lived on, never a Reach-Back. Recorded in §1.6 item 33; the game carries it in
-`GAME_SPEC.md` §5.14 and `CANON_MAP.md` F2. The name "the Long Walker" is the owner's (same day).
+`GAME_SPEC.md` §5.14 and `CANON_MAP.md` F2. The name "the Long Walker" is the owner's (same day), and so is the game's title: **Nikeverse: Darkness
+Rising**, always with the "Nikeverse:" prefix.
 
 ## The fitness game becomes the Echo Era's prequel, set in the Convergence (its cast: the Walkers)
 
