@@ -1,5 +1,23 @@
 # NIKEVERSE LORE ↔ GAME RECONCILIATION — CHANGELOG
 
+## The opening is rewritten in plain words; one wild Nike is met at the fence before the choice
+
+**Owner ruling (Tier 0, game-facing), 2026-12-16** - "yes approve all five, build it", on the build repo's opening rewrite
+draft (`docs/design/story/OPENING-REWRITE-DRAFT-2026-12-16.md`, Parts C to G). The owner's complaint was that the opening
+did not flow, the Nike that appeared was random, Charles sounded written, and the text blocks were hard to read. Rulings:
+(1) **Blank, a wild Nike, is met at the fence before the starter choice**, as a presentation figure: the player holds to
+soothe and the ring fills to half and stops; nothing is caught, no meter or Bond begins, no randomness is drawn; dark dust
+flickers on it as the player steps close and it bolts to the camp; it returns, dust-dark, only after the first Retnuhxed
+falls. The dust is what bites, never the soul. (2) **Charles's, Pebble's and Elena's opening lines are replaced** by plain
+words in a farmer's thinking-aloud voice (the build's `GAME_SPEC.md` §5.4 and §4.8 carry the new ratified lines; the
+TESANA twin is regenerated). (3) **Pebble speaks in the first person**, with the star sigil and its name until a portrait
+is approved. (4) Blank stays "it" until ruled. (5) The reference voice. **Lore effect: none to `CANON.md`.** The Mural
+card now says only that Nike, the first soul, broke into five thousand five hundred and fifty-five Nikes (a count of
+forms, never pieces or fragments) and that something out there eats them, called Nolem; it no longer names the Pattern,
+the thrones, the Scholars, the champion or the Devourer in the first minutes, and the socket and the empty seat stay
+unexplained with no sixth champion implied. The Retnuhxed is named once, by Charles, as a shell with a trapped soul that
+goes free when it falls. `GAME_DELTAS.md` §4 notes the game-side staging.
+
 ## The Long Walker is the Hub's lamp-keeper, and keeps his name there
 
 **Then, the same day:** the Hub calls him **the Long Walker** too (*"call the hub guy the Long Walker too so people know
