@@ -412,3 +412,8 @@ abandonment-proof, linear to zero HP, capped < 0.6, wild-tier only). CANON.md:96
 amendment) updated from "the frozen head-start" → "a monotone meter FLOOR … unfrozen owner 2026-08-15."
 Assertion-checked against the build's GAME_SPEC §4.5.1; all five lints green. Landed same-session with the
 build (GAME_SPEC + CATCH_PHASE_SPEC + CIRCLE_DESIGN) and the regenerated TESANA twin.
+
+## 2026-12-16 · The Wend placed (side game; proposal only)
+Owner approved The Wend's lore placement (game repo `docs/OWNER-RULINGS.md`, 2026-12-16). Filed `docs/THE_WEND_PROPOSAL.md`
+(placement, cast, canon citations, red lines, nine open questions); `GAME_DELTAS.md` header row + §4 bullet (authors no
+canon); `CHANGELOG.md` entry. No `CANON.md` or JSON change.

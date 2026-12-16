@@ -1,5 +1,18 @@
 # NIKEVERSE LORE ↔ GAME RECONCILIATION — CHANGELOG
 
+## The Wend is placed: its own reality, touched by Nolem before Comic Book 1 (a proposal, no CANON change)
+
+**Owner ruling (Tier 0, game-facing), 2026-12-16** - "Yes approve all three", item 2, on the side game's lore synthesis
+(`nikeverse-platform-game/docs/brainstorm/2026-12-16-lore-synthesis.md`). The Wend, a walking world, is its own reality on
+its own clock (`CANON.md` §1.2 extension), touched by Nolem between the Shattering and Comic Book 1; Nolem is never on
+screen, and the game ends with the Wend walking on unfound. Cast: Ballast (native Nike form), Kiteback (a stray Nike form),
+Drover (the Wend's Charles), Dolmorrow (a new kind: an instrument Nolem made from what he took, holding a moving place still
+so he can find it), soulless constructs that pin it (working name Tackwrights) and the Holdfast nails. **Lore effect: none to
+`CANON.md`.** Filed as a proposal, `docs/THE_WEND_PROPOSAL.md`, with its canon citations, red lines and nine open questions
+(among them: what Dolmorrow is made of against §1.6 item 15, the window's name, and the "Crossing" clash). Ballast and
+Kiteback are recorded as The Wend's, never shipped as catchable Nikes elsewhere. `GAME_DELTAS.md` lists The Wend as a game
+that authors no canon (header table and §4).
+
 ## The opening is private per player; the shared world begins at the hand-off
 
 **Owner ruling (Tier 0, game-facing), 2026-12-16** - "Let's go ahead.", on the build repo's multi-Opus consensus (`docs/design/story/OPENING-MULTIPLAYER-CONSENSUS-2026-12-16.md`). Each newcomer plays the opening (`created` to `handoff_done`) alone in their own Farm; friends each play their own and are placed together at the hand-off. Blank, Pebble and the Retnuhxed live in that Collector's own opening, and a freed tutorial soul stays a figure only its own player sees afterwards. A newcomer's tear is seen by that newcomer alone, so one viewer never sees two Charleses. A disconnect inside a 120 s grace resumes the same tick; after it, from the saved step. **Lore effect: none to `CANON.md`.** `GAME_DELTAS.md` §4 notes the game-side staging.
