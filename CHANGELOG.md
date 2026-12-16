@@ -1,5 +1,9 @@
 # NIKEVERSE LORE ↔ GAME RECONCILIATION — CHANGELOG
 
+## The opening is private per player; the shared world begins at the hand-off
+
+**Owner ruling (Tier 0, game-facing), 2026-12-16** - "Let's go ahead.", on the build repo's multi-Opus consensus (`docs/design/story/OPENING-MULTIPLAYER-CONSENSUS-2026-12-16.md`). Each newcomer plays the opening (`created` to `handoff_done`) alone in their own Farm; friends each play their own and are placed together at the hand-off. Blank, Pebble and the Retnuhxed live in that Collector's own opening, and a freed tutorial soul stays a figure only its own player sees afterwards. A newcomer's tear is seen by that newcomer alone, so one viewer never sees two Charleses. A disconnect inside a 120 s grace resumes the same tick; after it, from the saved step. **Lore effect: none to `CANON.md`.** `GAME_DELTAS.md` §4 notes the game-side staging.
+
 ## The opening is rewritten in plain words; one wild Nike is met at the fence before the choice
 
 **Owner ruling (Tier 0, game-facing), 2026-12-16** - "yes approve all five, build it", on the build repo's opening rewrite
