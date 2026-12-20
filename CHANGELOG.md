@@ -4,17 +4,6 @@
 
 **Owner ruling (Tier 0), 2026-12-20**, answered *"Yes both"* in the lead's chat. (1) Each Nike species has a natural size that follows its name and traits; size is never set by rarity or power (*"Mew is small but super powerful in Pokemon. So not necessarily to have Nikes large due to rarity. Onix is huge but weak"*, *"It should be per species as logical in name and traits"*). Each form is sized by its own name and traits, so a later form may be smaller than the earlier one (*"Yes decision 1"*), and some species are building-sized titans. (2) Corruption dust bulks a Corrupted Nike: the more warm Collectors come near, the more dust packs on as a shell, up to building size in a big group fight; stripping it shrinks it back and the waking shows the true Nike at its natural size. The soul never grows, the wall never adds bodies or souls, and "as if jealous" stays a simile. **Lore effect:** `CANON.md` new §2.5 and one added bullet in §5.3 (the dust bulk is part of the fight pressure). `GAME_DELTAS.md` L13 carries the amendment; `GAME_SPEC.md` §3.9 and §4.10.1 carry it in the build, twin regenerated.
 
-## Pebble: the Meadow's Corrupted Pebble is the Farm's Pebble, and Free is the canon ending
-
-**Owner ruling (Tier 0, game-facing), 2026-12-20**, recorded in the fitness game (`docs/PEBBLE_BOSS_PROPOSAL.md`, "Owner
-rulings 2026-12-20"; its `GAME_DELTAS.md` D36). (1) The Corrupted Pebble woken at the end of the fitness game's Meadow
-(prequel, "Darkness Rising") is the same soul the MMO's Farm pocket meets later, still "by my rocks". (2) Free is the canon
-ending and Bond is game-only: the fitness game keeps both choices playable, and the MMO assumes Pebble was freed and went
-home to its rocks. The MMO opening still lets the player genuinely choose Bond or Free (`GAME_SPEC.md` §5.4); Pebble's
-ratified lines are unchanged. A Corrupted Nike is stripped and woken, never killed; no motive is given for its waking
-(`CANON.md` §5.3). **Lore effect: none to `CANON.md`** (Pebble has no entry here). `GAME_DELTAS.md` §4 records it. Filing
-an upstream lore-proposal issue is not ruled and not done.
-
 ## The Wend is placed: its own reality, touched by Nolem before Comic Book 1 (a proposal, no CANON change)
 
 **Owner ruling (Tier 0, game-facing), 2026-12-16** - "Yes approve all three", item 2, on the side game's lore synthesis
