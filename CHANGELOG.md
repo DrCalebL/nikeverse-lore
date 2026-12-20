@@ -1,5 +1,16 @@
 # NIKEVERSE LORE ↔ GAME RECONCILIATION — CHANGELOG
 
+## Pebble: the Meadow's Corrupted Pebble is the Farm's Pebble, and Free is the canon ending
+
+**Owner ruling (Tier 0, game-facing), 2026-12-20**, recorded in the fitness game (`docs/PEBBLE_BOSS_PROPOSAL.md`, "Owner
+rulings 2026-12-20"; its `GAME_DELTAS.md` D36). (1) The Corrupted Pebble woken at the end of the fitness game's Meadow
+(prequel, "Darkness Rising") is the same soul the MMO's Farm pocket meets later, still "by my rocks". (2) Free is the canon
+ending and Bond is game-only: the fitness game keeps both choices playable, and the MMO assumes Pebble was freed and went
+home to its rocks. The MMO opening still lets the player genuinely choose Bond or Free (`GAME_SPEC.md` §5.4); Pebble's
+ratified lines are unchanged. A Corrupted Nike is stripped and woken, never killed; no motive is given for its waking
+(`CANON.md` §5.3). **Lore effect: none to `CANON.md`** (Pebble has no entry here). `GAME_DELTAS.md` §4 records it. Filing
+an upstream lore-proposal issue is not ruled and not done.
+
 ## The Wend is placed: its own reality, touched by Nolem before Comic Book 1 (a proposal, no CANON change)
 
 **Owner ruling (Tier 0, game-facing), 2026-12-16** - "Yes approve all three", item 2, on the side game's lore synthesis
