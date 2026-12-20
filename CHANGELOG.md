@@ -1,5 +1,9 @@
 # NIKEVERSE LORE ↔ GAME RECONCILIATION — CHANGELOG
 
+## Size is per species, and corruption dust bulks a Corrupted Nike
+
+**Owner ruling (Tier 0), 2026-12-20**, answered *"Yes both"* in the lead's chat. (1) Each Nike species has a natural size that follows its name and traits; size is never set by rarity or power (*"Mew is small but super powerful in Pokemon. So not necessarily to have Nikes large due to rarity. Onix is huge but weak"*, *"It should be per species as logical in name and traits"*). Each form is sized by its own name and traits, so a later form may be smaller than the earlier one (*"Yes decision 1"*), and some species are building-sized titans. (2) Corruption dust bulks a Corrupted Nike: the more warm Collectors come near, the more dust packs on as a shell, up to building size in a big group fight; stripping it shrinks it back and the waking shows the true Nike at its natural size. The soul never grows, the wall never adds bodies or souls, and "as if jealous" stays a simile. **Lore effect:** `CANON.md` new §2.5 and one added bullet in §5.3 (the dust bulk is part of the fight pressure). `GAME_DELTAS.md` L13 carries the amendment; `GAME_SPEC.md` §3.9 and §4.10.1 carry it in the build, twin regenerated.
+
 ## Pebble: the Meadow's Corrupted Pebble is the Farm's Pebble, and Free is the canon ending
 
 **Owner ruling (Tier 0, game-facing), 2026-12-20**, recorded in the fitness game (`docs/PEBBLE_BOSS_PROPOSAL.md`, "Owner

@@ -859,6 +859,16 @@ A Nike look is never a reward for holding anything outside the world: a holder o
 **Holder's Seal** (a nameplate frame, a plaque in their Sanctuary, one charm) — recognition only, never power and never
 a Nike of their own that others cannot meet.
 
+### 2.5 A kind has its own size · **RATIFIED (owner, 2026-12-20)**
+
+*"Yes both"*, with: *"Mew is small but super powerful in Pokemon. So not necessarily to have Nikes large due to rarity. Onix is huge but weak"* (he corrected the spelling to *"Onix*"*) *"It should be per species as logical in name and traits."*
+
+Each Nike species has a natural body size that follows its name and traits. Size is never set by rarity or power: a small Nike
+can be very strong, and a huge one can be weak. Each form is sized by its own name and traits, so a later evolved form may be
+smaller than the earlier one (owner, 2026-12-20, *"Yes decision 1"*; for example a form that condenses into something smaller and
+more dangerous), and some species are naturally huge, up to building-sized titans. The one thing that makes a Nike larger than its
+species is a Corrupted Nike's dust shell (§5.3), and the soul inside never grows.
+
 ---
 
 ## 3 · The fallen
@@ -1285,6 +1295,11 @@ is never the voice that did the striking.
 > - ⚠ AMENDED (owner, 2026-11-29) — **The waking shows only as fight pressure:** harder blows and a body that lasts
 >   longer. It never adds bodies or souls, and never changes the catch clock, the head-start cap, the IV floor, the
 >   catch meter or the phase count — **a wild Legendary stays two-phase** (above).
+> - ⚠ AMENDED (owner, 2026-12-20) — **The dust bulk is part of that fight pressure.** The more warm Collectors come near a
+> Corrupted Nike, the more dust packs onto it as a shell and the larger its silhouette grows, up to building size in a big group
+> fight; stripping the dust shrinks it back, and the waking shows the true Nike at its natural species size (§2.5). The soul never
+> grows, only the dust shell does, and the wall still never adds bodies or souls (owner: *"Yes both"*). This covers every wall in
+> this section, the 2026-11-27 and 2026-11-29 blocks included. *"As if jealous"* stays a simile, never a motive.
 > - ⚠ AMENDED (owner, 2026-11-29) — **The axis is unchanged.** *"Its axis is the CORRUPTION LEVEL — never rarity"*
 >   (above) stands: clinging is grip, not depth, so a great soul carries no more corruption than any other wild.
 > - ⚠ AMENDED (owner, 2026-11-29) — **Still no motive.** *"No motive, no knowing and no intent"* (the 2026-11-27 block
