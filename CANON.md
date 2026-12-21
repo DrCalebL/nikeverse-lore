@@ -818,7 +818,7 @@ cloth. It is never a beast walking on four legs: a Nike is a shattered soul that
 souls. The sole exception is a soul still falling, before its first bond exists, which has no settled form yet.
 
 And the bond itself is never a leash. The thread runs **chest to chest** and never from a hand to a creature; it
-hangs **slack and drifting** and never taut; the two walk **side by side**, with neither end pulling the other.
+hangs **slack and drifting** and never taut; neither end leads or pulls the other; the Nike carries the Collector, never ahead or beside.
 A taut line from a hand is the grammar of possession — the very lie a Collector's work exists to undo.
 
 > **A note for anyone illustrating the roster.** Several Legendaries are described here in frankly animal terms —
@@ -869,7 +869,7 @@ smaller than the earlier one (owner, 2026-12-20, *"Yes decision 1"*; for example
 more dangerous), and some species are naturally huge, up to building size for the largest kinds. The one thing that makes a Nike larger than its
 species is a Corrupted Nike's dust shell (§5.3), and the soul inside never grows.
 
-**Who may be big, and how big a bonded Nike is (owner, 2026-12-20 and 2026-12-21).** Any rarity may be Tiny to Huge, by name and traits. Only Legendaries and story set pieces may be Giant or Colossal (*"Yes sure"*; *"Only legendaries can become colossal or giant, but not necessarily mean all legendaries are"*), and a Legendary may be any size from Tiny up. A bonded Nike is more compact, and so is any Nike a Collector embodies: at most Large, about 2 to 3.2 m, so a Huge, Giant or Colossal species is Large once bonded or embodied; a Nike shows its full species size only in wild and Corrupted encounters and in set pieces, and there is no Full Form. Embodied Nikes may walk in towns and on the Farm, because Nike-form play reaches narrative and mechanics that the Collector alone cannot.
+**Who may be big, and how big a bonded Nike is (owner, 2026-12-20 and 2026-12-21).** Any rarity may be Tiny to Huge, by name and traits. Only Legendaries and story set pieces may be Giant or Colossal (*"Yes sure"*; *"Only legendaries can become colossal or giant, but not necessarily mean all legendaries are"*), and a Legendary may be any size from Tiny up. A bonded Nike is more compact, and so is any Nike a Collector embodies: at most Large, about 2 to 3.2 m, so a Huge, Giant or Colossal species is Large once bonded or embodied; a Nike shows its full species size only in wild and Corrupted encounters and in set pieces, and there is no Full Form. A Nike that carries someone draws in close around them, and a bonded one keeps that shape. The wild stand their kind's size. At the first embody the body settles in close around the Collector; it is shown, never narrated. A Nike held by a Harbinger follows the Corrupted size rule (§5.3), never this cap. Embodied Nikes may walk in towns and on the Farm, because Nike-form play reaches narrative and mechanics that the Collector alone cannot.
 
 ---
 
@@ -1117,7 +1117,7 @@ or translation. They may *accept* what is offered.
 
 A Collector who reaches a shattered soul comes to one of three honest ends, and **all three are real**.
 
-- **Taken into keeping.** The soul walks with the Collector as one of the few who can be carried at once, and
+- **Taken into keeping.** The soul goes on with the Collector, one of the few it carries at once, and
   the Pattern gains a living thread.
 - **Reached, and then let go.** The two part in trust, and the soul **returns to the Pattern** — its thread
   re-anchored, its connection restored, it **runs free back into the wild** and goes on living, healed and
@@ -1299,7 +1299,7 @@ is never the voice that did the striking.
 >   catch meter or the phase count — **a wild Legendary stays two-phase** (above).
 > - ⚠ AMENDED (owner, 2026-12-20) — **The dust bulk is part of that fight pressure.** The more warm Collectors come near a
 > Corrupted Nike, the more dust packs onto it as a shell and the larger its silhouette grows, up to building size in a big group
-> fight; stripping the dust shrinks it back, and the waking shows the true Nike at its natural species size (§2.5). The soul never
+> fight; stripping the dust shrinks it back, and the waking shows the Nike at its natural species size (§2.5). The soul never
 > grows, only the dust shell does, and the wall still never adds bodies or souls (owner: *"Yes both"*). This covers every wall in
 > this section, the 2026-11-27 and 2026-11-29 blocks included. *"As if jealous"* stays a simile, never a motive.
 > - ⚠ AMENDED (owner, 2026-12-20, *"yes to 2x dust rule"*) — **One bulk rule.** The bulk is at most twice the Nike's natural
@@ -1378,7 +1378,7 @@ is never the voice that did the striking.
 > comes **only from souls that fell on their own** — corrupted kin who *accepted* Nolem's numbing, or Nikes the fallen
 > **declined to wake and left under**. It **never** comes from a Collector corrupting its own warm Nikes: doing so
 > would **INSTALL** the numbing, and the numbing is **accepted, never installed** (the surviving clause above) — the one
-> thing absolutely forbidden. The seized soul is held on the **taut Leash** (the inversion of the bond, which is never
+> thing absolutely forbidden. The seized soul is held taut, the inversion of the bond (which is never
 > a leash — §2.3), and it stays **walled, asleep, and UNREACHED** — which is exactly why it stays **savable**: an
 > unreached soul is never past reaching (§3.1). Release is the recovery: the Corrupted Nike **roams free** (§5.2) and
 > can then be **woken the warm way** (soothe → wake → Bond/Free). It **never degrades toward Retnuhxed** — past-saving
