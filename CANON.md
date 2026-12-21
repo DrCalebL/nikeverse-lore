@@ -869,7 +869,7 @@ smaller than the earlier one (owner, 2026-12-20, *"Yes decision 1"*; for example
 more dangerous), and some species are naturally huge, up to building size for the largest kinds. The one thing that makes a Nike larger than its
 species is a Corrupted Nike's dust shell (§5.3), and the soul inside never grows.
 
-**Who may be big, and how big a Nike walks (owner, 2026-12-20 and 2026-12-21).** Any rarity may be Tiny to Huge, by name and traits. Only Legendaries and story set pieces may be Giant or Colossal (*"Yes sure"*; *"Only legendaries can become colossal or giant, but not necessarily mean all legendaries are"*), and a Legendary may be any size from Tiny up. A Nike that walks beside its Collector is at most Large, about 2 to 3.2 m: "a great soul gathers itself to walk beside its Collector", so a Huge, Giant or Colossal species gathers down to Large, and there is no Full Form. Embodied Nikes may walk in towns and on the Farm, because Nike-form play reaches narrative and mechanics that the Collector alone cannot.
+**Who may be big, and how big a Nike walks (owner, 2026-12-20 and 2026-12-21).** Any rarity may be Tiny to Huge, by name and traits. Only Legendaries and story set pieces may be Giant or Colossal (*"Yes sure"*; *"Only legendaries can become colossal or giant, but not necessarily mean all legendaries are"*), and a Legendary may be any size from Tiny up. A bonded Nike is more compact: it is at most Large, about 2 to 3.2 m, so a Huge, Giant or Colossal species is Large once bonded, and there is no Full Form. Embodied Nikes may walk in towns and on the Farm, because Nike-form play reaches narrative and mechanics that the Collector alone cannot.
 
 ---
 
