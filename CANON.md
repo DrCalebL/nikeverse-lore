@@ -866,8 +866,10 @@ a Nike of their own that others cannot meet.
 Each Nike species has a natural body size that follows its name and traits. Size is never set by rarity or power: a small Nike
 can be very strong, and a huge one can be weak. Each form is sized by its own name and traits, so a later evolved form may be
 smaller than the earlier one (owner, 2026-12-20, *"Yes decision 1"*; for example a form that condenses into something smaller and
-more dangerous), and some species are naturally huge, up to building-sized titans. The one thing that makes a Nike larger than its
+more dangerous), and some species are naturally huge, up to building size for the largest kinds. The one thing that makes a Nike larger than its
 species is a Corrupted Nike's dust shell (§5.3), and the soul inside never grows.
+
+**Who may be big, and how big a Nike walks (owner, 2026-12-20 and 2026-12-21).** Any rarity may be Tiny to Huge, by name and traits. Only Legendaries and story set pieces may be Giant or Colossal (*"Yes sure"*; *"Only legendaries can become colossal or giant, but not necessarily mean all legendaries are"*), and a Legendary may be any size from Tiny up. A Nike that walks beside its Collector is at most Large, about 2 to 3.2 m: "a great soul gathers itself to walk beside its Collector", so a Huge, Giant or Colossal species gathers down to Large, and there is no Full Form. Embodied Nikes may walk in towns and on the Farm, because Nike-form play reaches narrative and mechanics that the Collector alone cannot.
 
 ---
 
@@ -1300,6 +1302,11 @@ is never the voice that did the striking.
 > fight; stripping the dust shrinks it back, and the waking shows the true Nike at its natural species size (§2.5). The soul never
 > grows, only the dust shell does, and the wall still never adds bodies or souls (owner: *"Yes both"*). This covers every wall in
 > this section, the 2026-11-27 and 2026-11-29 blocks included. *"As if jealous"* stays a simile, never a motive.
+> - ⚠ AMENDED (owner, 2026-12-20, *"yes to 2x dust rule"*) — **One bulk rule.** The bulk is at most twice the Nike's natural
+> height, reached with eight or more warm Collectors near and less with fewer. It shrinks as the dust is stripped and is the natural
+> size at the waking. It only enlarges the target, never the reach, and a Harbinger never counts toward the growth. Never bulked:
+> Melon, Elbonzys, OG Nike, wild Legendaries and Colossal Nike, whose dust shows as a crust. The *"up to building size in a big
+> group fight"* above is refined: a Nike is building-sized by its own kind, up to building size for the largest kinds (§2.5).
 > - ⚠ AMENDED (owner, 2026-11-29) — **The axis is unchanged.** *"Its axis is the CORRUPTION LEVEL — never rarity"*
 >   (above) stands: clinging is grip, not depth, so a great soul carries no more corruption than any other wild.
 > - ⚠ AMENDED (owner, 2026-11-29) — **Still no motive.** *"No motive, no knowing and no intent"* (the 2026-11-27 block
