@@ -1378,8 +1378,8 @@ is never the voice that did the striking.
 > comes **only from souls that fell on their own** — corrupted kin who *accepted* Nolem's numbing, or Nikes the fallen
 > **declined to wake and left under**. It **never** comes from a Collector corrupting its own warm Nikes: doing so
 > would **INSTALL** the numbing, and the numbing is **accepted, never installed** (the surviving clause above) — the one
-> thing absolutely forbidden. The seized soul is held taut, the inversion of the bond (which is never
-> a leash — §2.3), and it stays **walled, asleep, and UNREACHED** — which is exactly why it stays **savable**: an
+> thing absolutely forbidden. The seized soul is held taut, the inversion of the bond,
+> and it stays **walled, asleep, and UNREACHED** — which is exactly why it stays **savable**: an
 > unreached soul is never past reaching (§3.1). Release is the recovery: the Corrupted Nike **roams free** (§5.2) and
 > can then be **woken the warm way** (soothe → wake → Bond/Free). It **never degrades toward Retnuhxed** — past-saving
 > is a *nature*, not a stage a Collector can push a soul into (§3.1). A Harbinger IS a Collector, drifted and Vowed
