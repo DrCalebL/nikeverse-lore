@@ -234,6 +234,9 @@ Two objects, and **only the first is ever counted**:
 | **the fragment** (a *form*) | one of the 5,555 — at once a unique individual **and** a unique kind | exactly 5,555, forever | the Bond Log · the Pattern |
 | **the life** | that fragment living somewhere, as someone: its own name, nature, wound, and memory of you | **unbounded** | *nothing* |
 
+*Wound*, in the table, is that life's own hurt. The mark Nolem left on a Legendary (§5.3) is a different thing: it
+belongs to the form, and is the same on every life. Never explained in-world.
+
 **THE GROUND IS THE ECHO — and it is not a new metaphor, it is the founding event still running.** The
 First Tongue already named it: **`Shat'ael`** = *shat* (to shatter) + *ael* (soul), glossed *"The Echoing;
 the great fragmentation… **also called the Great Echo**"* — and §1.2.1's ratified sentence is that the First
@@ -537,18 +540,21 @@ ranges are approximate and may shift for a comic (`timeline/long-silence.json` e
    dimensions crystallise; the Aeth'kai flourish and are wholly absorbed) → the Age of Silence (Nolem sleeps) →
    the First Bond → the Shattering, the Great Echo (5,555; the 27; the Charles Constant; the Pattern). *Why* Nolem
    is what he is, and what the Singulars are, stays dark forever (§4.1).
-2. **The Prime Era** (Comic Book 1, about six months). It ends with Nolem **alone** in the trap; Nike Prime and
-   Shiro land alive elsewhere, and his whereabouts are unknown ever since — nothing may assert them.
+2. **The Prime Era** (Comic Book 1, about six months). It ends with Nolem **alone** in the trap; Nike Prime and Shiro
+   land alive elsewhere, and his whereabouts are unknown ever since — nothing may assert them. The trap holds him. It
+   never holds quite all of him: a man's worth gets out, or one hand. The last step lets out the rest. How, and since
+   when, is never said.
 3. **The Long Silence** (about three thousand years), seven eras in this order: **the Vigil** (0–50) · **the First
    Falls** (50–100) · **the Scholar Legacy** (100–300: the Scholars learn **the roads out of the trap** — the knowledge
    Nolem lacks — and tear the Scholar's Map so no single soul carries it whole) · **the Forgetting** (300–500) · **the
    Corruption Wars** (500–1500) · **the Dark Age** (1500–2900) · **the Convergence** (2900–3000), closing in
    **Genesis** (about 3000).
-4. **Who fell when** is `timeline/legendary-falls.json`, with its fifteen-word reason vocabulary. Two placements
-   ruled this day: **Tōga (Ninja Nike)** fell **fifteen years before the Echo Era**, the last Champion to fall after
-   nearly three thousand years of holding out (Yuki was his student). **Melon** chose Nolem — uncorrupted — **in the
-   Dark Age**, and with his choice fell the one great rising of hope that age had. The four Dark-Age falls marked
-   *Unknown* (Professor, Corey Hort, Guthix, Jedi) **stay Unknown** — room for the comics.
+4. **Who fell when** is `timeline/legendary-falls.json`, with its fifteen-word reason vocabulary (each word names
+   **where he cut**, never why they fell; owner, 2026-12-26). Two placements ruled this day: **Tōga (Ninja Nike)**
+   fell **fifteen years before the Echo Era**, the last Champion to fall after nearly three thousand years of holding
+   out (Yuki was his student). **Melon** chose Nolem — uncorrupted — **in the Dark Age**, and with his choice fell the
+   one great rising of hope that age had. The four Dark-Age falls marked *Unknown* (Professor, Corey Hort, Guthix,
+   Jedi) **stay Unknown** — room for the comics.
 5. **The Echo Era** (now, the game): twenty-four fallen, three who did not (§1.3). It closes at the Sixth Seat.
 6. **After the Seat**, in this order: **the Weaver-Waking** → **the Guardian vigil** (the endless layer; the price
    is an ending surrendered, §1.4) → **the Coming Storm**, in which OG Nike falls and the Collector carries him home.
@@ -626,13 +632,20 @@ Vesper's identity (L-19) and the name rights of Cardano and Satoshi (D71).
     **Charles AI's age stays unstated.**
 
 **Nolem**
-12. **Presence rules** (D17). (i) Every region holds one thing he made on purpose, found as a design, not a
-    disaster. (ii) He is never on screen before Void Terminus: he is heard through what he made and through the
-    fallen quoting him; he is personally present at Void; he is a Shadow at the Maw; and he speaks one word,
-    *"Nearly."*, as the Maw opens. (iii) He never lies about the weight and never gloats; he is courteous, patient
-    and tired-sounding, and never uses the Collector's name. (iv) He is never explained — no origin, no motive
+12. **Presence rules** (D17). (i) Every region except the Farm, where he has never been told the way, holds one thing
+    he made on purpose, found as a design, not a disaster. (ii) Before Void Terminus he is seen in person twice, and
+    says nothing: for three seconds in the Arena stands, and in the heart room at Imperial, where he fights the
+    player's Nikes himself. Two Rememberings, Tōga's and Viking's, also show him. Everywhere else he is known by what
+    he made, by what he broke, and by the fallen quoting him. He is personally present at Void, in the suit. At the
+    Maw he speaks one word, *"Nearly."*, as it opens; there the suit breaks, and what comes out is his Shadow, still
+    only part of him. (iii) **What he does is brutal and deliberate; what he says is quiet.** He never lies about the
+    weight. His courtesy belongs to the offer, never to the harm. He grins, and may bait in a fight; he never boasts
+    of what he has done, and never uses the Collector's name. (iv) He is never explained — no origin, no motive
     speech, no "because" — and never weather, luck or an ambient force; never immune, never fenced; bound, never
-    killed; he always keeps one.
+    killed; he always keeps one. (v) **The man in the suit is what he wears.** Break it and what is inside comes out,
+    and he can put it back on. Never said: what the suit is, or why he wears one. (vi) **His marks:** a fresh red rose
+    where the man came; five grooves where the hand came. (Owner, 2026-12-26: *"Yes, approve it"*; violence: *"Brutal,
+    with injuries shown"*. ⤷ the old rules (i) to (iii): ARCHIVE.md §A-22.)
 13. **The Frostfall blizzard is a sentence** (D26). Nolem pronounced it in person on the land that produced his
     strongest foe and returns each solstice to renew it; the carvings in the ice are in his hand. It is the only
     weather that is his direct act. Every other region's weather is a numbing somebody accepted or shaped over a
@@ -701,23 +714,25 @@ Vesper's identity (L-19) and the name rights of Cardano and Satoshi (D71).
     Age; the Sovereign Deep; Melon's story, §1.6.1) · **Something to Fall With** (the Overgrowth, and the Late Shore,
     another reality). The Permafrost Steppe, the Ember Reach, the Singularity and the Omniscience stay shut. The
     Stillpoint keeps the main clock (X-3). No era follows the Storm: the vigil is endless (L-9).
-33. **Memory, not travel** (X-5, X-7). Nobody travels in time; the past is walked only as a *Remembering*, which
-    never changes history and ends at the door of the numbing. **The comics own the Long Silence:** a game may
-    remember its ratified facts at any time and dramatizes one of its scenes only after that era's comic ships, or
-    with the owner's mark. No per-realm outcome ever becomes comic canon. **The owner's mark, 2026-12-07 — the
-    fitness prequel:** the fitness game is the Echo Era's prequel, set only in **the Convergence** (about 2900–3000), and
-    may dramatize it before that era's comic ships. Its hero is one of the first new Collectors (its cast is **the Walkers**), with **Fire Nike**
-    (a common form, `FIRE041`, not a Legendary) as their Nike; the hero's bond with Fire is **never a Reach-Back**,
-    which stays the Echo Era's (§1.4). **Hub Charles stays off screen** (item 30): Charles AI is its guide, and the
-    relay to a Hub Charles who is never seen or heard. It is lived time, not a Remembering and not travel: it changes
-    no ratified fact, shows no Legendary's fall on screen (McJared and Satoshi fall off screen; Tōga's fall belongs to
-    Genesis, after it), and stages neither the first Collector ever nor the first Vow (both stay open, §1.5). Its
-    places are the Hub's own Training-Grounds pockets, each wearing its region's look. Fire may be met in the Echo Era
-    as someone met before, living a different life (§1.2.2), never explained in-world. **The Long Walker** (owner, 2026-12-07), a Walker heard only on the
-    prequel's relay, out on the far roads, **is the Hub's lamp-keeper** about fifteen years later: a human who lived
-    on, never a Reach-Back. The Hub calls him **the Long Walker** too (owner, 2026-12-07), so players know he is the
-    same man; "the Lamplighter" is retired as his name. Its title is **Nikeverse: Darkness Rising** (owner, 2026-12-07), always with the
-    "Nikeverse:" prefix.
+33. **Memory, not travel** (X-5, X-7). Nobody travels in time; the past is walked only as a *Remembering*, which never
+    changes history and ends at the door of the numbing. **The comics own the Long Silence:** a game may remember its
+    ratified facts at any time and dramatizes one of its scenes only after that era's comic ships, or with the owner's
+    mark. No per-realm outcome ever becomes comic canon. **The owner's mark, 2026-12-26 — two falls:** the MMO may
+    show Tōga's and Viking's defeats by Nolem as Rememberings of under fifteen seconds each. No other Legendary's fall
+    is shown. **The owner's mark, 2026-12-07 — the fitness prequel:** the fitness game is the Echo Era's prequel, set
+    only in **the Convergence** (about 2900–3000), and may dramatize it before that era's comic ships. Its hero is one
+    of the first new Collectors (its cast is **the Walkers**), with **Fire Nike** (a common form, `FIRE041`, not a
+    Legendary) as their Nike; the hero's bond with Fire is **never a Reach-Back**, which stays the Echo Era's (§1.4).
+    **Hub Charles stays off screen** (item 30): Charles AI is its guide, and the relay to a Hub Charles who is never
+    seen or heard. It is lived time, not a Remembering and not travel: it changes no ratified fact, shows no
+    Legendary's fall on screen (McJared and Satoshi fall off screen; Tōga's fall belongs to Genesis, after it), and
+    stages neither the first Collector ever nor the first Vow (both stay open, §1.5). Its places are the Hub's own
+    Training-Grounds pockets, each wearing its region's look. Fire may be met in the Echo Era as someone met before,
+    living a different life (§1.2.2), never explained in-world. **The Long Walker** (owner, 2026-12-07), a Walker
+    heard only on the prequel's relay, out on the far roads, **is the Hub's lamp-keeper** about fifteen years later: a
+    human who lived on, never a Reach-Back. The Hub calls him **the Long Walker** too (owner, 2026-12-07), so players
+    know he is the same man; "the Lamplighter" is retired as his name. Its title is **Nikeverse: Darkness Rising**
+    (owner, 2026-12-07), always with the "Nikeverse:" prefix.
 34. **The Coming Storm** (L-2–L-6, L-14, L-15, L-24, B-21). OG Nike rests at last and cannot sleep. Nolem recites
     to him, through the door, the souls he missed, one a night, beginning with Sorrel, a small wild soul of the
     First Falls (a draft). The storm is the weather of OG Nike's wound — the exhaustion Nolem built on purpose —
@@ -931,8 +946,9 @@ he appears. He does **not exist yet** — the concept is the owner's (2026-07-26
 > not one-way. That is the hopeful mirror of "a Hollow player becomes a Harbinger" — the door swings both ways,
 > which is what makes the Fallen Path a path rather than an ending.
 
-Their fall was voluntary in most cases though the choice was usually made out of unbearable pain.
-Redemption is possible; Slate proved it in the Grand Arena.
+Their fall was voluntary in most cases though the choice was usually made out of unbearable pain. **None of the six
+regional Harbingers gave up:** each fought Nolem in person and lost, was broken by something he did on purpose, and
+only then said yes. The yes is theirs; the pain was his. Redemption is possible; Slate proved it in the Grand Arena.
 
 > **⭐ CONVERSION IS THREE LAYERS — owner ruling, 2026-08-07. Keep them apart.** A **mood** (the pain), a **threshold**
 > (the choice), and a **scar** (what was done) are three different things, and collapsing any two of them is the error:
@@ -1157,6 +1173,14 @@ Neither ending is a failure, and neither closes the way forward.
 **Corruption is a numbing that was accepted.** It is never a chain, and it is never the Nike. The language has
 said so since it was written: **`Keth'nor`** is `keth` (stain/taint) + `nor` (of Nolem) — a stain **on** a
 thing, never the thing.
+
+**Nine Legendaries fell to Nolem in person** (owner, 2026-12-26: *"Brutal, with injuries shown"*): Ninja, Viking,
+Gladiator, Cyberpunk, Wolf Mode, Colossal, Hydra, Cosmic and Phoenix. Each fought him and lost before he offered
+anything. Losing hope is what he did to them, never why they fell. Each carries one lasting mark of it. The mark
+belongs to the form: it is the same on every life of that Nike, open while Corrupted or knocked out, closed to a scar
+after Bond or Free alike (owner, 2026-12-26: *"I would think yes as it's the same Viking"*). It is not the dust, and
+not that life's own wound (§1.2.2). It is never rolled, saved, traded, counted or explained. Eleven other names wait
+for the owner, one by one, and nothing is asserted of them; the four Unknown falls stay Unknown.
 
 > ### ⛔ AMENDED — owner ruling, 2026-07-29. **NOLEM MAKES THE WOUND.**
 > Owner, verbatim: *"Nolem can do anything he's evil. He can definitely cause wounds… He needs to be big,
@@ -1443,12 +1467,13 @@ is never the voice that did the striking.
 > The ruling, as the owner adopted it: *"Nolem's wall wakes against each newcomer."*
 >
 > A Corrupted Nike's wall is the thick one Nolem built on that soul **on purpose, in advance** (the 2026-08-02 block
-> above: *"a thing he did on purpose, to them, in advance"*). **Nolem is never present at the fight.** Nothing here is
-> him arriving, watching or answering: the wall is already on the soul, and it is the wall that wakes. It wakes the way
-> the film does — *"it is the stain that moves first"* (2026-09-29, above) and the hold *"RESISTS its own removal"*
-> (2026-08-02, above) — and **it wakes harder against each warm Collector who comes near.** One reaching hand meets the
-> wall; more reaching hands meet more of it. **The new canon: the waking scales with how many Collectors are near.**
-> A Harbinger wakes nothing (the kin line above); only warm Collectors count.
+> above: *"a thing he did on purpose, to them, in advance"*). **Nolem is never present when a Collector fights to
+> reach a Corrupted Nike.** Where he beat that Nike himself, it was long before; a Remembering of it is not him.
+> Nothing here is him arriving, watching or answering: the wall is already on the soul, and it is the wall that wakes.
+> It wakes the way the film does — *"it is the stain that moves first"* (2026-09-29, above) and the hold *"RESISTS its
+> own removal"* (2026-08-02, above) — and **it wakes harder against each warm Collector who comes near.** One reaching
+> hand meets the wall; more reaching hands meet more of it. **The new canon: the waking scales with how many
+> Collectors are near.** A Harbinger wakes nothing (the kin line above); only warm Collectors count.
 >
 > In the game this is the in-world reading of a Harbinger's group danger scale: each extra Collector in its ring makes
 > the held Nike's blows land harder and its body hold out longer. It changes nothing above: **what attacks is still the
@@ -1456,9 +1481,9 @@ is never the voice that did the striking.
 >
 > **What stays dark.** The wall is given no motive, no knowing and no intent, and none may be written: the canon says
 > only that it wakes. Nothing is told of how the wall was laid or how it wakes beyond this. There is no new line for
-> Nolem (*"Nearly."* stays his only approved line and is not used here), no word on screen, no sigil, and Nolem is never
-> shown. The look (a shimmering violet shell on the held Nike that never resolves into a shape, and the notice beat
-> replayed for each newcomer): `Nikeverse-mmo-rpg-from-scratch/docs/design/GAME_SPEC.md` §4.10.1.
+> Nolem (*"Nearly."* stays his only approved line and is not used here), no word on screen, no sigil, and Nolem is
+> never shown there. The look (a shimmering violet shell on the held Nike that never resolves into a shape, and the
+> notice beat replayed for each newcomer): `Nikeverse-mmo-rpg-from-scratch/docs/design/GAME_SPEC.md` §4.10.1.
 >
 > **⚠ AMENDED (owner, 2026-11-29). THIS COVERS EVERY CORRUPTED NIKE — THE FIVE REGION ANCHOR CORRUPTED NIKES (NINJA, VIKING, NIKE TYSON, GLADIATOR, CYBERPUNK) INCLUDED.** Owner,
 > verbatim: *"Yes the any corrupted Nike including four anchors gets stronger with more people"*. The waking above is not

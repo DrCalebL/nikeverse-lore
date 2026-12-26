@@ -554,3 +554,295 @@ and rest timers were ruled afterwards (*"yes to 2,3,4"*, R18); they are game mec
 timetable, and a timetable is something you look up, not something you meet. A story beat has to be findable, so every
 Legendary of the story keeps its rotation. This is a plain reversal for any wild Legendary: the reading of
 2026-09-28/29 that every Legendary is on a known rotation and never left to luck now binds story Legendaries only.
+
+## A-22 · Nolem before "brutal, with injuries shown" (archived 2026-12-26)
+
+**Was** (`timeline/legendary-falls.json`):
+
+> The last Champion to fall, after nearly three thousand years of holding out. Fifteen years before the Echo Era he made a deal to protect his people from a Retnuhxed Apex that came through a rift in the Shadow Temple, taking corruption to save them from something worse. He saw futures without hope; the price was his freedom. His clan still remembers him, and his student Yuki fought for him for three years. (RATIFIED owner 2026-09-29; formerly placed in The Forgetting — ARCHIVE A-5.)
+
+**Was** (`timeline/long-silence.json`):
+
+> Contract - fifteen years before the Echo Era, after nearly three thousand years of holding out; made a deal to protect his people from a Retnuhxed Apex (RATIFIED (owner, 2026-09-29), ARCHIVE A-5)
+
+**Was** (`characters/legendary-nikes/index.json`):
+
+> Contract - saw futures without hope
+
+**Was** (`timeline/legendary-falls.json`):
+
+> Killed everything worth killing. Needed battle to feel alive. Nolem promised worthy opponents forever.
+
+**Was** (`timeline/long-silence.json`):
+
+> Boredom - needed battle to feel alive
+
+**Was** (`characters/legendary-nikes/index.json`):
+
+> Addiction - needed battle to feel alive
+
+**Was** (`timeline/legendary-falls.json`):
+
+> Fighting was all he knew. When Nolem offered an arena spanning infinity, he signed the contract.
+
+**Was** (`timeline/long-silence.json`):
+
+> Contract - fighting became all he knew
+
+**Was** (`characters/legendary-nikes/index.json`):
+
+> Contract - fighting is all he knows
+
+**Was** (`timeline/legendary-falls.json`):
+
+> Believed the system was broken beyond repair. Came to see Nolem as inevitable progress.
+
+**Was** (`timeline/long-silence.json`):
+
+> Ideology - believed Nolem's way was better
+
+**Was** (`characters/legendary-nikes/index.json`):
+
+> Ideology - believed Nolem's way was better
+
+**Was** (`timeline/legendary-falls.json`):
+
+> The wolf was always there. Nolem didn't corrupt him. He just let the wolf out.
+
+**Was** (`timeline/long-silence.json`):
+
+> Curse - the wolf was always there
+
+**Was** (`characters/legendary-nikes/index.json`):
+
+> Curse - the wolf was always there, Nolem just let it out
+
+**Was** (`timeline/legendary-falls.json`):
+
+> Accidentally destroyed a dimension trying to save it. Couldn't live with what he'd done.
+
+**Was** (`timeline/long-silence.json`):
+
+> Guilt - destroyed a dimension trying to save it
+
+**Was** (`characters/legendary-nikes/index.json`):
+
+> Guilt - accidentally destroyed a dimension trying to save it
+
+**Was** (`timeline/legendary-falls.json`):
+
+> Multiple heads that couldn't agree on anything. Nolem offered silence. Unity. Peace.
+
+**Was** (`timeline/long-silence.json`):
+
+> Internal conflict - Nolem offered peace between heads
+
+**Was** (`characters/legendary-nikes/index.json`):
+
+> Internal conflict - Nolem offered peace between the heads
+
+**Was** (`timeline/legendary-falls.json`):
+
+> Saw the heat death of the universe. Everything ends. Why delay the inevitable?
+
+**Was** (`timeline/long-silence.json`):
+
+> Nihilism - saw heat death of universe
+
+**Was** (`characters/legendary-nikes/index.json`):
+
+> Nihilism - saw the heat death of the universe and gave up
+
+**Was** (`timeline/legendary-falls.json`):
+
+> Died and reborn a thousand times. Just wanted to sleep. Nolem offered eternal rest.
+
+**Was** (`timeline/long-silence.json`):
+
+> Exhaustion - tired of endless rebirth
+
+**Was** (`characters/legendary-nikes/index.json`):
+
+> Exhaustion - tired of endless rebirth
+
+**Was** (`singulars/nolem.json`):
+
+> Can absorb beings who die in despair, gaining their consciousness and power.
+
+> Wait until they're too tired to resist
+
+> Convince them that connection is pointless
+
+> Never on screen before Void Terminus: heard through what he made and through the fallen quoting him; personally present at Void; a Shadow at the Maw; one word, 'Nearly.', as the Maw opens.
+
+> He never lies about the weight and never gloats; courteous, patient, tired-sounding; never uses the Collector's name.
+
+**Was** (`characters/legendary-nikes/index.json`):
+
+> He made a deal to protect his people from a Retnuhxed Apex that came through a rift in the Shadow Temple, taking corruption to save them from something worse.
+
+> Then Nolem found the fracture and corrupted only the weakest head, the one that whispered 'why do we have to share?'. That head corrupted the others.
+
+> Froze himself from guilt over a dimension he accidentally destroyed.
+
+> His corruption is nihilism—the conviction that everything ends, so nothing matters.
+
+> Immortality's exhaustion given form. The undying flame that wants nothing more than to finally go out.
+
+> Corrupted by ideology—believed Nolem's way of revolution was better than reform.
+
+**Was** (`dimensions/shinden.json`):
+
+> Corrupted by Nolem's whispers of isolation.
+
+> The loneliness of seeing futures where everyone he loves dies
+
+**Was** (`dimensions/frostfall.json`):
+
+> The boredom of having no equal
+
+> has fought without rest for three hundred years
+
+**Was** (`dimensions/imperial-colosseum.json`):
+
+> Identity beyond purpose \u2014 fighting is all he has left
+
+**Was** (`dimensions/neon-city.json`):
+
+> Corrupted by ideology \u2014 believed Nolem's revolution was better than reform.
+
+> Ideology \u2014 the system is broken and Nolem offered a way to tear it down
+
+**Was** (`dimensions/void-terminus.json`):
+
+> Corruption is nihilism.
+
+**Was** (`characters/harbingers/index.json`):
+
+> Collectors who gave in to Nolem's whispers
+
+> Ambition that consumed loyalty
+
+> Ambition outgrew bonds. Sacrificed every relationship for power.
+
+> Wanted to be the best not to help, but to prove superiority. Betrayed everyone who believed in him. Nolem said: 'You deserve more.' Cassius agreed.
+
+> Brilliant, charismatic, driven — but hollow.
+
+> Uploaded consciousness to escape physical pain.
+
+> When Nolem found Echo, barely a self remained.
+
+> Cassius serves for power
+
+**Was** (`dimensions/imperial-colosseum.json`):
+
+> His best student Cassius betrayed everything for Nolem's power. That failure defines him.
+
+> Ambition that consumed loyalty
+
+> Ambition outgrew bonds. Sacrificed every relationship for power.
+
+> but hollow. The tragedy: he was talented enough to be great without Nolem.
+
+**Was** (`dimensions/neon-city.json`):
+
+> Uploaded consciousness to escape physical pain.
+
+**Was** (`CANON.md`):
+
+> 12. **Presence rules** (D17). (i) Every region holds one thing he made on purpose, found as a design, not a
+> disaster. (ii) He is never on screen before Void Terminus: he is heard through what he made and through the
+> fallen quoting him; he is personally present at Void; he is a Shadow at the Maw; and he speaks one word,
+> *"Nearly."*, as the Maw opens. (iii) He never lies about the weight and never gloats; he is courteous, patient
+> and tired-sounding, and never uses the Collector's name. (iv) He is never explained — no origin, no motive
+> speech, no "because" — and never weather, luck or an ambient force; never immune, never fenced; bound, never
+> killed; he always keeps one.
+
+> A Corrupted Nike's wall is the thick one Nolem built on that soul **on purpose, in advance** (the 2026-08-02 block
+> above: *"a thing he did on purpose, to them, in advance"*). **Nolem is never present at the fight.** Nothing here is
+> him arriving, watching or answering: the wall is already on the soul, and it is the wall that wakes. It wakes the way
+> the film does — *"it is the stain that moves first"* (2026-09-29, above) and the hold *"RESISTS its own removal"*
+> (2026-08-02, above) — and **it wakes harder against each warm Collector who comes near.** One reaching hand meets the
+> wall; more reaching hands meet more of it. **The new canon: the waking scales with how many Collectors are near.**
+> A Harbinger wakes nothing (the kin line above); only warm Collectors count.
+
+> **What stays dark.** The wall is given no motive, no knowing and no intent, and none may be written: the canon says
+> only that it wakes. Nothing is told of how the wall was laid or how it wakes beyond this. There is no new line for
+> Nolem (*"Nearly."* stays his only approved line and is not used here), no word on screen, no sigil, and Nolem is never
+> shown. The look (a shimmering violet shell on the held Nike that never resolves into a shape, and the notice beat
+> replayed for each newcomer): `Nikeverse-mmo-rpg-from-scratch/docs/design/GAME_SPEC.md` §4.10.1.
+
+**Was** (`build repo docs/design/GAME_SPEC.md`):
+
+> a deal to protect his people from a Retnuhxed Apex
+
+> contract — saw futures without hope
+
+> Viking (boredom — needed battle to feel alive)
+
+> boredom/emptiness — needed battle to feel alive
+
+> Gladiator (contract — an arena spanning infinity)
+
+> contract — an arena spanning infinity; arc
+
+> Cyberpunk (ideology — Nolem as inevitable progress)
+
+> ideology — Nolem as inevitable progress; arc
+
+> Wolf Mode (curse — "the wolf was always there; Nolem just let it out")
+
+> curse — "the wolf was always there; Nolem just let it out"; arc
+
+> Colossal (guilt — destroyed a dimension trying to save it)
+
+> guilt — destroyed a dimension trying to save it; arc
+
+> Hydra (internal-conflict — Nolem offered silence between the heads)
+
+> internal-conflict; arc
+
+> Cosmic (nihilism — saw the heat death)
+
+> nihilism — saw the heat death; arc
+
+> Phoenix (exhaustion — tired of endless rebirth)
+
+> exhaustion — tired of endless rebirth; arc
+
+> Nolem offered the one thing all three heads wanted: silence
+
+> ambition that consumed loyalty
+
+> hollow; betrayed everyone; Nolem said "You deserve more" and Cassius agreed.
+
+> Uploaded her consciousness to escape physical pain;
+
+> hollow; Nolem said "You deserve more" and Cassius agreed;
+
+> uploaded her consciousness to escape physical pain;
+
+> **Nolem is never present**
+
+> Nolem never on screen
+
+> (these six are binding; others as stated per brief)
+
+> rarity tier, mesh/portrait, species name
+
+> her first lethal hit revives her once per battle
+
+> fused by Nolem into one agreeing voice, because silence was the one thing all three wanted
+
+> someone he loved freely LEFT,
+
+**Now:** Nolem beat nine Legendaries himself before he offered anything, and each carries one lasting mark; none of the six
+regional Harbingers gave up; he is seen twice, silent, before Void Terminus; what he does is brutal and what he says is quiet.
+(`CANON.md` §1.5 items 2 and 4, §1.6 items 12 and 33, §3.1, §5.3; `singulars/nolem.json`; `timeline/`; the character and dimension files.)
+
+**Ruling:** owner, 2026-12-26: *"So will this nolem hurt by violence? I hope so"*; asked how violent, *"Brutal, with injuries shown"*;
+then, to the whole text, *"Yes, approve it"* (build repo `docs/design/story/nolem-2026-12-25/MERGE.md`). On the marks: *"I would think
+yes as it's the same Viking"*.
+
+**Why:** the old causes read as the Legendaries and Harbingers giving up. The reason words stay, as where he cut, never why they fell.

@@ -21,7 +21,7 @@
   "abilities": [
     {
       "name": "Absorption",
-      "description": "Can absorb beings who die in despair, gaining their consciousness and power."
+      "description": "Kills and absorbs whoever he reaches. A soul he has broken comes easiest."
     },
     {
       "name": "Corruption Through Isolation",
@@ -42,8 +42,8 @@
   ],
   "methods": {
     "isolation": "Separate beings from their connections",
-    "exhaustion": "Wait until they're too tired to resist",
-    "despair": "Convince them that connection is pointless",
+    "exhaustion": "Hurt them without rest until resisting costs more than they have.",
+    "despair": "Use what they love to hurt them, until holding on is what hurts.",
     "rest": "Offer to 'take the weight' — absorption disguised as relief",
     "targetsTheLeastHeld": "He goes after the ones fewest people are holding — the sharpened form of 'isolation' above, ruled 2026-07-30. It is a preference his own arithmetic gives him rather than a taste he chose (and see targetsTheLeastHeldIsNotImmunity: a preference, never a confinement): un-holding a shape costs him every hold on it, so the cheapest thing he can take is whatever is being carried by one person, or by nobody. It follows that a Collector who chooses to carry an unloved shape is carrying exactly the one he wants most, and that the loneliest soul in the Pattern is always the next one he reaches for.",
     "neverReleasesTheLast": "HE ALWAYS KEEPS ONE — owner ruling 2026-07-31, the companion to targetsTheLeastHeld. He never lets the weave close: at least one form is always held out of the Pattern, at any scale, forever. The whole weave is TOUCHABLE, never HOLDABLE. ⚠ This is a FLOOR on his reach, never a cap and never a quota — at load he holds hundreds; one is the least he can do and still exist, because a Pattern that closes is the end of him. It is why he does not ignore a small realm either: a threshold he cannot cross would be exactly the ambient-force writing power.writingRule forbids, and that rule's own clause decides it — 'make the cost of beating him the thing that is expensive, NEVER his reach.'",
@@ -114,9 +114,11 @@
   "storyRulings20260929": {
     "presenceRules": [
       "Every region holds one thing he made on purpose, found as a design, not a disaster.",
-      "Never on screen before Void Terminus: heard through what he made and through the fallen quoting him; personally present at Void; a Shadow at the Maw; one word, 'Nearly.', as the Maw opens.",
-      "He never lies about the weight and never gloats; courteous, patient, tired-sounding; never uses the Collector's name.",
-      "Never explained: no origin, no motive speech, no 'because'; never weather, luck or an ambient force; never immune, never fenced; bound, never killed; he always keeps one."
+      "Before Void Terminus he is seen in person twice, and says nothing: for three seconds in the Arena stands, and in the heart room at Imperial, where he fights the player's Nikes himself. Two Rememberings, Tōga's and Viking's, also show him. Everywhere else he is known by what he made, by what he broke, and by the fallen quoting him. He is personally present at Void, in the suit. At the Maw he speaks one word, 'Nearly.', as it opens; there the suit breaks, and what comes out is his Shadow, still only part of him.",
+      "What he does is brutal and deliberate; what he says is quiet. He never lies about the weight. His courtesy belongs to the offer, never to the harm. He grins, and may bait in a fight; he never boasts of what he has done, and never uses the Collector's name.",
+      "Never explained: no origin, no motive speech, no 'because'; never weather, luck or an ambient force; never immune, never fenced; bound, never killed; he always keeps one.",
+      "The man in the suit is what he wears. Break it and what is inside comes out, and he can put it back on. Never said: what the suit is, or why he wears one.",
+      "His marks: a fresh red rose where the man came; five grooves where the hand came."
     ],
     "learnsTheRoads": "Why the trap weakens (story ruling D2): every soul he absorbs gives him what it knew, and the roads out of the trap are what the Scholars knew and tore the Map to hide. OG Nike has caught the fallen for three thousand years so he could not learn from them; as OG Nike tires, more slip past. 'He cannot go where he has never been told.' Whether what he holds is the soul or only what it knew is never said (roadmap L-10).",
     "frostfallSentence": "The Endless Blizzard is a sentence he pronounced in person on the land that produced his strongest foe, renewed each solstice; the carvings in the ice are in his hand. It is the only weather that is his direct act (story ruling D26).",
@@ -155,7 +157,8 @@
       "Gladiator's and Viking's weapons LODGE IN HIM and he clears them by releasing energy from within his own body.",
       "Ordinary troops cannot subdue him at any number.",
       "Nike Prime — a being purpose-grown from the DNA of thousands of Nikes — can physically push him back, and still cannot beat him.",
-      "A stadium-wide electrical discharge damages his weapon, not him."
+      "A stadium-wide electrical discharge damages his weapon, not him.",
+      "In person he fights unhurried, with one hand, and tidies himself afterwards. He beat nine Legendaries this way before he offered: Ninja, Viking, Gladiator, Cyberpunk, Wolf Mode, Colossal (by the hand alone), Hydra, Cosmic, Phoenix (owner, 2026-12-26)."
     ],
     "psychologicalMethod": "He does not taunt with threats; he taunts with loneliness. 'Feeling unloved?' — and the reply that names him: 'I sense that you make everyone feel that way.' The corruption is delivered as MIND TRICKS aimed at resolve, which is why the ones who come back remember being inside it.",
     "writingRule": "Never write him as weather, luck, or an ambient force. He is deliberate, patient, personally present, and he plans. When in doubt, make him bigger — and make the cost of beating him the thing that is expensive, never his reach."

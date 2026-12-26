@@ -55,7 +55,7 @@
       ],
       "legendaryFalls": [
         { "name": "Dr Caleb Nike", "reason": "Curiosity - wanted to understand Nolem from inside" },
-        { "name": "Phoenix Nike", "reason": "Exhaustion - tired of endless rebirth" }
+        { "name": "Phoenix Nike", "reason": "Exhaustion - Nolem put Phoenix out at every waking, a thousand times" }
       ],
       "endsWhen": "Scholars sacrifice themselves, knowledge survives in hidden locations"
     },
@@ -73,9 +73,9 @@
         "Truth: It wasn't written by Aeth'kai - it was a Scholar Nike"
       ],
       "legendaryFalls": [
-        { "name": "Viking Nike", "reason": "Boredom - needed battle to feel alive" },
+        { "name": "Viking Nike", "reason": "Boredom - every fight he won cost a village; Nolem cut him down at the last gate" },
         { "name": "Nel Nike", "reason": "Self-hatred - believed she deserved corruption" },
-        { "name": "Wolf Mode Nike", "reason": "Curse - the wolf was always there" }
+        { "name": "Wolf Mode Nike", "reason": "Curse - he locked the wolf in; Nolem drew the bolts and beat him" }
       ],
       "endsWhen": "The Prime Era is forgotten by most. Only fragments remain."
     },
@@ -93,13 +93,13 @@
         "Some Legendaries go into hiding"
       ],
       "legendaryFalls": [
-        { "name": "Gladiator Nike", "reason": "Contract - fighting became all he knew" },
+        { "name": "Gladiator Nike", "reason": "Contract - made to kill a friend in a sealed helmet, then beaten; he signed to forget" },
         { "name": "Nike Tyson Nike", "reason": "Boredom - lonely at the top" },
-        { "name": "Cyberpunk Nike", "reason": "Ideology - believed Nolem's way was better" },
-        { "name": "Colossal Nike", "reason": "Guilt - destroyed a dimension trying to save it" },
+        { "name": "Cyberpunk Nike", "reason": "Ideology - Nolem cut her calls, then beat him; he built a city nobody could leave" },
+        { "name": "Colossal Nike", "reason": "Guilt - Nolem's hand crushed the town he was sheltering in his own" },
         { "name": "Pigsterio Nike", "reason": "Guilt - used power and destroyed something precious" },
         { "name": "Olecram Nike", "reason": "Identity loss - Nolem promised to make him whole" },
-        { "name": "Hydra Nike", "reason": "Internal conflict - Nolem offered peace between heads" }
+        { "name": "Hydra Nike", "reason": "Internal conflict - Nolem hurt two heads whenever one spoke, then crushed all three necks" }
       ],
       "endsWhen": "Only fragments of resistance remain"
     },
@@ -117,7 +117,7 @@
         "Hope is nearly extinct"
       ],
       "legendaryFalls": [
-        { "name": "Cosmic Nike", "reason": "Nihilism - saw heat death of universe" },
+        { "name": "Cosmic Nike", "reason": "Nihilism - Nolem put out his stars one by one, then the light in his chest" },
         { "name": "Peter Porker Nike", "reason": "Exhaustion - carried too much alone" },
         { "name": "Cardano Whale Nike", "reason": "Grief - lost something in the depths" },
         { "name": "Professor Nike", "reason": "Unknown" },
@@ -165,7 +165,7 @@
         "The prophecy of Nike Prime's return spreads"
       ],
       "legendaryFalls": [
-        { "name": "Ninja Nike", "reason": "Contract - fifteen years before the Echo Era, after nearly three thousand years of holding out; made a deal to protect his people from a Retnuhxed Apex (RATIFIED (owner, 2026-09-29), ARCHIVE A-5)" }
+        { "name": "Ninja Nike", "reason": "Contract - fifteen years before the Echo Era, after nearly three thousand years of holding out; Nolem sent the Apex, one house a night, then beat him in person; he made the deal to save the last house (RATIFIED (owner, 2026-09-29), ARCHIVE A-5)" }
       ],
       "endsWhen": "The Echo Era begins"
     }

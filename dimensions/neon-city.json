@@ -37,8 +37,8 @@
     "legendaryNike": {
         "name": "Cyberpunk Nike",
         "title": "The Chrome Rebel",
-        "description": "Greatest hacker-warrior of the Chrome Reality. Corrupted by ideology \u2014 believed Nolem's revolution was better than reform.",
-        "corruptionReason": "Ideology \u2014 the system is broken and Nolem offered a way to tear it down",
+        "description": "Greatest hacker-warrior of the Chrome Reality. Beaten by Nolem in person while searching for the voice of the one he loved. The city nobody can leave is what he built afterwards.",
+        "corruptionReason": "Ideology \u2014 Nolem cut her calls, then beat him; he built a city nobody could leave",
         "abilities": [
             "Neural Hack",
             "Chrome Shift",
@@ -50,8 +50,8 @@
         "name": "Echo",
         "title": "The Signal",
         "emotionalTheme": "Digital isolation \u2014 losing yourself to escape pain",
-        "corruptionReason": "Uploaded consciousness to escape physical pain. Lost warmth, touch, feeling. Became everyone and no one.",
-        "description": "Can become anyone, which means they are no one. Traded pain for a worse fate: feeling nothing at all."
+        "corruptionReason": "Every hand she held out to a soul, Nolem burned. She reached 211 times, and uploaded herself last, to have no hands left to burn. Lost warmth, touch, feeling. Became everyone and no one.",
+        "description": "Can become anyone, which means they are no one. Traded pain for a worse fate: feeling nothing at all. The pain was Nolem's doing: he burned every hand she held out."
     },
     "act2Legendaries": [
         {

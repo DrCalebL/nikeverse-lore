@@ -35,8 +35,8 @@
   "legendaryNike": {
     "name": "Ninja Nike",
     "title": "The Shadow That Sees All Futures",
-    "description": "Master of shadow arts, able to perceive possible futures. Corrupted by Nolem's whispers of isolation.",
-    "corruptionReason": "The loneliness of seeing futures where everyone he loves dies",
+    "description": "Master of shadow arts, able to perceive possible futures. Beaten by Nolem in person, and corrupted.",
+    "corruptionReason": "Nolem sent the Apex, one house a night, then beat him in person; he made the deal to save the last house",
     "abilities": ["Shadow Step", "Future Sight", "Assassination Arts"],
     "freedBy": "Showing him futures where connection survives"
   },
@@ -45,7 +45,7 @@
     "name": "Yuki",
     "title": "The Devoted Shadow",
     "emotionalTheme": "Devotion twisted into possession \u2014 born from genuine love",
-    "corruptionReason": "Three years holding the line while she watched her master suffer. Nolem offered the one thing she still wanted: to stay at his side. When the mist sealed her out she took the Vow to stand close to him inside the dark (owner, 2026-09-29, story ruling D8).",
+    "corruptionReason": "Three years holding the line while she watched her master suffer. Each time she reached him Nolem hurt him for it. She drew her father's sword on Nolem, and he broke it. Nolem offered the one thing she still wanted: to stay at his side. When the mist sealed her out she took the Vow to stand close to him inside the dark (owner, 2026-09-29, story ruling D8).",
     "description": "Ninja Nike's best and most devoted student. She stood against the corruption for three years \u2014 longer than anyone in Shinden \u2014 while holding her screaming master. Accepting Nolem's gift was not weakness but exhausted devotion choosing the only path it could still see. Her master is not dead; he is corrupted, and she still loves him."
   },
   

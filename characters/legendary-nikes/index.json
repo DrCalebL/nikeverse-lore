@@ -23,7 +23,7 @@
       "primeEraRole": "Champion - Leader/General of the Five",
       "homeDimension": "Colosseum World (now Imperial Colosseum)",
       "corruptionTheme": "Identity beyond purpose",
-      "corruptionReason": "Contract - fighting is all he knows",
+      "corruptionReason": "Contract - made to kill a friend in a sealed helmet, then beaten; he signed to forget",
       "corruptionEra": "The Corruption Wars (500-1000 years after Prime Era)",
       "raidBoss": true,
       "campaignBoss": true,
@@ -45,8 +45,8 @@
       "primeEraRole": "Champion - Assassin/Scout",
       "homeDimension": "Shinden Realm (now Shinden)",
       "corruptionTheme": "The loner finding belonging",
-      "corruptionReason": "Contract - saw futures without hope",
-      "corruptionEra": "Fifteen years ago — NOT The Forgetting. He made a deal to protect his people from a Retnuhxed Apex that came through a rift in the Shadow Temple, taking corruption to save them from something worse. The shipped Shinden arc depends on this being recent: his clan still remembers him.",
+      "corruptionReason": "Contract - Nolem sent the Apex, one house a night, then beat him in person; he made the deal to save the last house",
+      "corruptionEra": "Fifteen years ago — NOT The Forgetting. Nolem sent a Retnuhxed Apex through a rift in the Shadow Temple, then beat him in person, and he took the corruption to save the last of his people. The shipped Shinden arc depends on this being recent: his clan still remembers him.",
       "raidBoss": true,
       "campaignBoss": true,
       "quote": "I thought I saw Shiro leave through a portal. I convinced myself I was dreaming.",
@@ -67,7 +67,7 @@
       "primeEraRole": "Champion - Berserker/Tank",
       "homeDimension": "Frozen Tundra (now Frostfall)",
       "corruptionTheme": "Finding something to protect",
-      "corruptionReason": "Addiction - needed battle to feel alive",
+      "corruptionReason": "Boredom - every fight he won cost a village; Nolem cut him down at the last gate",
       "corruptionEra": "The Forgetting (300-500 years after Prime Era)",
       "raidBoss": true,
       "campaignBoss": true,
@@ -113,7 +113,7 @@
       "primeEraRole": "Champion - Tech Fighter/Sniper",
       "homeDimension": "Chrome Reality (now Neon City)",
       "corruptionTheme": "Revolution vs reform",
-      "corruptionReason": "Ideology - believed Nolem's way was better",
+      "corruptionReason": "Ideology - Nolem cut her calls, then beat him; he built a city nobody could leave",
       "corruptionEra": "The Corruption Wars (500-1000 years after Prime Era)",
       "raidBoss": true,
       "campaignBoss": true,
@@ -121,7 +121,7 @@
       "gameEncounter": {
         "encounterDimension": "Neon City",
         "encounterAct": "Act 1 - Boss",
-        "gameNarrative": "Corrupted by ideology—believed Nolem's way of revolution was better than reform. Echo, the Harbinger who uploaded their consciousness to escape pain, serves as his enforcer. Freeing Cyberpunk Nike unlocks the Deep Network where three more Legendaries exist as corrupted programs.",
+        "gameNarrative": "Beaten by Nolem in person while searching for the voice of the one he loved. The city nobody can leave is what he built afterwards. Echo, the Harbinger who uploaded their consciousness to escape pain, serves as his enforcer. Freeing Cyberpunk Nike unlocks the Deep Network where three more Legendaries exist as corrupted programs.",
         "quote_game": "The system is broken. I'm just accelerating the inevitable."
       }
     },
@@ -352,7 +352,7 @@
       "primeEraRole": "Multiple minds couldn't agree to join",
       "whyNotRecruited": "Internal conflict - the three heads argued endlessly",
       "corruptionTheme": "Unity from division",
-      "corruptionReason": "Internal conflict - Nolem offered peace between the heads",
+      "corruptionReason": "Internal conflict - Nolem hurt two heads whenever one spoke, then crushed all three necks",
       "corruptionEra": "The Corruption Wars (owner, 2026-09-29, story ruling D29; matches timeline/legendary-falls.json; ⤷ ARCHIVE.md §A-17)",
       "raidBoss": true,
       "campaignBoss": false,
@@ -360,7 +360,7 @@
       "gameEncounter": {
         "encounterDimension": "Frostfall",
         "encounterAct": "Act 2",
-        "gameNarrative": "Three arguing heads breach the frozen sea as the thaw spreads. One wants destruction, one urges caution, one just wants to go back to sleep. They were not always three: one Nike, then a dimensional collision, and suddenly three minds in one body. Charles helped them find balance, and for a while the Hydra was the Convergence's greatest success story — proof that even the broken could be made whole. Then Nolem found the fracture and corrupted only the weakest head, the one that whispered 'why do we have to share?'. That head corrupted the others. Now all three are twisted, each blaming the others, each trying to take control, and every time you cut one down the others grow stronger.",
+        "gameNarrative": "Three arguing heads breach the frozen sea as the thaw spreads. One wants destruction, one urges caution, one just wants to go back to sleep. They were not always three: one Nike, then a dimensional collision, and suddenly three minds in one body. Charles helped them find balance, and for a while the Hydra was the Convergence's greatest success story — proof that even the broken could be made whole. Then Nolem hurt two heads whenever one spoke, and crushed all three necks into one voice. Now all three are twisted, each blaming the others, each trying to take control, and every time you cut one down the others grow stronger.",
         "quote_game": "FINALLY FREE! I say we DESTROY everything! / Wait. We should assess— / I just want to go back to sleep."
       }
     },
@@ -374,7 +374,7 @@
       "primeEraRole": "Lost to his curse - too dangerous to approach",
       "whyNotRecruited": "Couldn't tell friend from foe",
       "corruptionTheme": "Living with what you became",
-      "corruptionReason": "Curse - the wolf was always there, Nolem just let it out",
+      "corruptionReason": "Curse - he locked the wolf in; Nolem drew the bolts and beat him",
       "corruptionEra": "The Forgetting",
       "raidBoss": true,
       "campaignBoss": false,
@@ -396,7 +396,7 @@
       "primeEraRole": "Collateral damage too high to deploy",
       "whyNotRecruited": "Would have destroyed the Colosseum just by arriving",
       "corruptionTheme": "Protection over destruction",
-      "corruptionReason": "Guilt - accidentally destroyed a dimension trying to save it",
+      "corruptionReason": "Guilt - Nolem's hand crushed the town he was sheltering in his own",
       "corruptionEra": "The Corruption Wars",
       "raidBoss": true,
       "campaignBoss": false,
@@ -404,7 +404,7 @@
       "gameEncounter": {
         "encounterDimension": "Frostfall",
         "encounterAct": "Act 2",
-        "gameNarrative": "What appeared to be a snow-covered mountain peak is actually Colossal Nike—a titan frozen mid-stride, now awakening as Frostfall thaws. Avalanches cascade as he stirs. Froze himself from guilt over a dimension he accidentally destroyed. His grief erupts into rage; each wild swing causes earthquakes. You climb his massive form to reach his head—to reach the NIKE inside the monster.",
+        "gameNarrative": "What appeared to be a snow-covered mountain peak is actually Colossal Nike—a titan frozen mid-stride, now awakening as Frostfall thaws. Avalanches cascade as he stirs. Froze himself from guilt over a town Nolem crushed inside his hands. His grief erupts into rage; each wild swing causes earthquakes. You climb his massive form to reach his head—to reach the NIKE inside the monster.",
         "quote_game": "I TRIED TO HELP. I ALWAYS TRY. EVERYTHING I TOUCH... BREAKS."
       }
     },
@@ -461,7 +461,7 @@
       "primeEraRole": "Drifting between realities - couldn't be located",
       "whyNotRecruited": "Exists partially outside normal space",
       "corruptionTheme": "Finding meaning in temporary things",
-      "corruptionReason": "Nihilism - saw the heat death of the universe and gave up",
+      "corruptionReason": "Nihilism - Nolem put out his stars one by one, then the light in his chest",
       "corruptionEra": "The Dark Age",
       "raidBoss": true,
       "campaignBoss": false,
@@ -469,7 +469,7 @@
       "gameEncounter": {
         "encounterDimension": "Void Terminus",
         "encounterAct": "Act 2",
-        "gameNarrative": "Found where reality grows thin and stars seem close enough to touch. A figure made of stardust and void, born from cosmic dust and entropy. Stars are born and die within him in seconds. His corruption is nihilism—the conviction that everything ends, so nothing matters. Expands into a miniature galaxy during battle.",
+        "gameNarrative": "Found where reality grows thin and stars seem close enough to touch. A figure made of stardust and void, born from cosmic dust and entropy. Stars are born and die within him in seconds. Nolem put out his stars one by one, then the light in his chest; the numbing tells him everything ends, so nothing matters. Expands into a miniature galaxy during battle.",
         "quote_game": "Every star dies. Every bond breaks. Why pretend otherwise?"
       }
     },
@@ -483,7 +483,7 @@
       "primeEraRole": "Mid-rebirth cycle - unreachable",
       "whyNotRecruited": "Was literally dead at the time (temporarily)",
       "corruptionTheme": "Immortality doesn't mean loneliness",
-      "corruptionReason": "Exhaustion - tired of endless rebirth",
+      "corruptionReason": "Exhaustion - Nolem put Phoenix out at every waking, a thousand times",
       "corruptionEra": "Early Silence (100-200 years after Prime Era)",
       "raidBoss": true,
       "campaignBoss": false,
@@ -491,7 +491,7 @@
       "gameEncounter": {
         "encounterDimension": "Void Terminus",
         "encounterAct": "Act 2",
-        "gameNarrative": "Found in a region alternating between scorching heat and cold ash. Has died and been reborn countless times—each cycle a scream of 'please let me rest.' Erupts into a pillar of fire touching the void itself. Immortality's exhaustion given form. The undying flame that wants nothing more than to finally go out.",
+        "gameNarrative": "Found in a region alternating between scorching heat and cold ash. Has died and been reborn countless times—each cycle a scream of 'please let me rest.' Erupts into a pillar of fire touching the void itself. Nolem was standing there at every waking and put the fire out again. What begs for rest is what he left.",
         "quote_game": "Do you know what it's like to die a thousand times and remember every one?"
       }
     },

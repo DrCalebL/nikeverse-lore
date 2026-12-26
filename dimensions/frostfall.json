@@ -37,7 +37,7 @@
     "name": "Viking Nike",
     "title": "The Frost-Blooded",
     "description": "The greatest warrior of Frostfall. Undefeated in combat, he seeks only worthy opponents.",
-    "corruptionReason": "The boredom of having no equal",
+    "corruptionReason": "every fight he won cost a village; Nolem cut him down at the last gate",
     "abilities": ["Berserker Rage", "Frost Resistance", "Rally Cry"],
     "freedBy": "Showing him that true strength is protecting others"
   },
@@ -46,7 +46,7 @@
     "name": "Erik",
     "title": "The Prisoner in His Own Body",
     "emotionalTheme": "A man who said yes once, in despair, and is trapped inside it \u2014 he chose the door; Nolem built the room",
-    "corruptionReason": "In a winter when his daughter Sigrid was dying of cold he took the Vow once, in despair \u2014 never lose anyone again \u2014 and has said no to it every day since (owner, 2026-09-29, story ruling D21; \u2937 ARCHIVE.md \u00a7A-14).",
+    "corruptionReason": "In a winter when his daughter Sigrid was dying of cold he took the Vow once, in despair \u2014 never lose anyone again \u2014 and has said no to it every day since (owner, 2026-09-29, story ruling D21; \u2937 ARCHIVE.md \u00a7A-14). For thirty nights he cut the ice off a full woodshed. On the last, Nolem beat him and shut his arms in it until morning, ten steps from her window.",
     "description": "Frostfall's war-leader. His body serves while his true self watches from inside it. His wife Hild and his daughter Sigrid (who never speaks) wait in Hv\u00edtvik \u2014 the bonds he never stopped feeling are both his vulnerability and his way back. He has harmed no human; his scar is the souls he FINISHED (D39)."
   },
   
@@ -84,7 +84,7 @@
     {
       "name": "Eternal Battlefield",
       "type": "Boss Arena",
-      "description": "Where Viking Nike has fought without rest for three hundred years, ringed by the frozen dead"
+      "description": "Where Viking Nike has fought without rest for some two and a half thousand years, ringed by the frozen dead"
     }
   ],
   

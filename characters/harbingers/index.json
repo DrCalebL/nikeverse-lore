@@ -1,8 +1,8 @@
 {
   "description": "Harbingers are fallen Collectors (the player-kind: fallen people, never Nikes) who serve as Nolem's regional lieutenants, each blocking the path to a corrupted Legendary Nike. THE HARBINGER CONSTANT (owner, 2026-09-29; CANON.md §1.3, §1.6 item 1): Harbingers are countless. They remain 'the Harbingers': fallen human Collectors, converted, never corrupted, through the Vow. Six are the REGIONAL Harbingers, listed below, one to a region. More may be named as the story needs them: Vesper is simply a named Harbinger, arriving in Expansion 4, and Vane stands outside the regional six (both are recorded under namedOutsideTheRegions, not in the harbingers list, which holds the regional six only). A fallen Legendary Nike is a separate category, a 'Corrupted Legendary' (a 'Fallen Champion'): the region bosses the Collector purifies, NOT a Harbinger. Each Harbinger has a deeply personal, tragic relationship with their fall.",
   "nature": {
-    "origin": "Collectors who gave in to Nolem's whispers — each for deeply personal reasons",
-    "corruption": "Voluntary in most cases, though the 'choice' was often made from unbearable pain",
+    "origin": "Collectors Nolem broke, who said yes afterwards — each for deeply personal reasons",
+    "corruption": "Voluntary in most cases, though the 'choice' was often made from unbearable pain; each of the regional six fought Nolem in person first, and lost",
     "redemption": "Possible — proven by Slate's redemption in the Grand Arena",
     "role": "Serve as Nolem's lieutenants, blocking paths to Legendary Nikes"
   },
@@ -26,7 +26,7 @@
       "dimension": "Shinden",
       "title": "The Devoted Shadow",
       "emotionalTheme": "Devotion twisted into possession — born from genuine love",
-      "corruptionReason": "Three years fighting corruption while watching Ninja Nike suffer. When the mist sealed her out she took the Vow to stand close to him inside the dark (owner, 2026-09-29, story ruling D8).",
+      "corruptionReason": "Three years fighting corruption while watching Ninja Nike suffer. Each time she reached him Nolem hurt him for it. She drew her father's sword on Nolem, and he broke it. When the mist sealed her out she took the Vow to stand close to him inside the dark (owner, 2026-09-29, story ruling D8).",
       "family": "Her father, the swordsmith Kageyama Sōhei, disowned her for following a Nike master and still sets a second bowl each night (D8).",
       "backstory": "Ninja Nike's best student. Stood against corruption for three years — longer than anyone else in Shinden. Watched her master twist into something unrecognizable, held them while they screamed at shadows. When Nolem offered his gift, it wasn't weakness — it was exhausted devotion choosing the only remaining path.",
       "gameCharacterization": "Fierce and articulate. Doesn't see herself as corrupted — she's the only one who truly cared enough to sacrifice everything. Her corruption lets her feel what Ninja Nike feels. Genuinely believes freeing him would cause more pain.",
@@ -44,7 +44,7 @@
       "dimension": "Frostfall",
       "title": "The Prisoner in His Own Body",
       "emotionalTheme": "A man who said yes once, in despair, and is trapped inside it — he chose the door; Nolem built the room",
-      "corruptionReason": "In a winter when his daughter Sigrid was dying of cold he took the Vow once, in despair — never lose anyone again — and has said no to it every day since (owner, 2026-09-29, story ruling D21; ⤷ the old sheet archived: ARCHIVE.md §A-14).",
+      "corruptionReason": "In a winter when his daughter Sigrid was dying of cold he took the Vow once, in despair — never lose anyone again — and has said no to it every day since (owner, 2026-09-29, story ruling D21; ⤷ the old sheet archived: ARCHIVE.md §A-14). For thirty nights he cut the ice off a full woodshed. On the last, Nolem beat him and shut his arms in it until morning, ten steps from her window.",
       "backstory": "Frostfall's war-leader. His body serves, but his true self watches from inside it. His wife Hild and his daughter Sigrid wait in Hvítvik, where Sigrid keeps a lantern lit; Sigrid never speaks (D24). He has harmed no human: his scar is the souls he FINISHED; the dead in the Frozen Harbor's ice are the drowned of Nolem's storm (D23, D39).",
       "gameCharacterization": "Not a willing servant — a prisoner of his own yes. Bjorn the Wise says 'he was like a son to me.' Post-redemption: 'I lived on rage for years. Told myself it was strength. But it was just... fear wearing armor.' Refusing his despair (and speaking Hild's sayings when his eyes surface) redeems him; he sits outside the lit window and Sigrid carries the lantern out to him (D22).",
       "abilities": [
@@ -61,7 +61,7 @@
       "dimension": "Grand Arena",
       "title": "The Burned-Out Collector",
       "emotionalTheme": "Trauma disguised as apathy — lost six partners",
-      "corruptionReason": "After losing six partners to corruption, he stopped caring and fell through the Vow rather than risk more pain (owner ruling 2026-11-19: he fell through the Vow like every Harbinger; the old 'severed his bonds' / 'didn't join Nolem' wording is retired).",
+      "corruptionReason": "After losing six partners to corruption, he stopped caring and fell through the Vow rather than risk more pain (owner ruling 2026-11-19: he fell through the Vow like every Harbinger; the old 'severed his bonds' / 'didn't join Nolem' wording is retired). Six times a partner stepped in to protect another, and Nolem took the one who stepped in. The last time it was for Slate himself, who had struck at Nolem and lost.",
       "backstory": "Was once a good Collector. Lost six partners to corruption. Something inside broke. Stopped caring, bonding, trying. 'Caring less means surviving more.' But survival without connection is exactly what Nolem preaches.",
       "gameCharacterization": "Most sympathetic Harbinger. Not evil, just exhausted. Fights out of habit. Post-redemption: 'When I saw you in that ring, protecting each other, trusting each other... I remembered why I started fighting.' Receives full redemption arc.",
       "redemptionArc": "The first Harbinger REDEEMED in-game — restored to being a Collector. Watches the Walker's bonds in action and chooses to reconnect.",
@@ -80,10 +80,10 @@
       "name": "Cassius",
       "dimension": "Imperial Colosseum",
       "title": "The Fallen Student",
-      "emotionalTheme": "Ambition that consumed loyalty",
-      "corruptionReason": "Colosseum Charles's best student. Ambition outgrew bonds. Sacrificed every relationship for power.",
-      "backstory": "Trained under Colosseum Charles with extraordinary promise. Brilliant, charismatic, driven — but hollow. Wanted to be the best not to help, but to prove superiority. Betrayed everyone who believed in him. Nolem said: 'You deserve more.' Cassius agreed.",
-      "gameCharacterization": "Guards the path to Champion's Cells. Colosseum Charles: 'Once one of my best students — before corruption took everything good and twisted it into ambition.' The tragedy: Cassius was talented enough to be great without Nolem.",
+      "emotionalTheme": "Loyalty broken on purpose, until only ambition was left",
+      "corruptionReason": "Colosseum Charles's best student. He held a gate for his teacher and Nolem broke him on it. Then he was asked each evening for one name, or two people would go. He wrote his own, and it was crossed out. On the twelfth night he wrote someone else's. His ambition is where Nolem cut.",
+      "backstory": "Trained under Colosseum Charles with extraordinary promise. Brilliant, charismatic, driven. Wanted to be the best, and wanted his teacher to see it. Nolem used both. He came home the one who had written the names, and never said so.",
+      "gameCharacterization": "Guards the path to Champion's Cells. Colosseum Charles: 'Once one of my best students — before corruption took everything good and twisted it into ambition.' The tragedy: Cassius was talented enough to be great without Nolem. His teacher still does not know what was done to him.",
       "abilities": [
         "Political Manipulation",
         "Betrayer's Strike",
@@ -98,8 +98,8 @@
       "dimension": "Neon City",
       "title": "The Signal",
       "emotionalTheme": "Digital isolation — losing yourself to escape pain",
-      "corruptionReason": "Uploaded consciousness to escape physical pain. Lost warmth, touch, feeling. Became everyone and no one.",
-      "backstory": "Suffered unbearable physical pain. Digital upload removed pain but also warmth, touch, genuine feeling. Identity dissolved into signal. When Nolem found Echo, barely a self remained.",
+      "corruptionReason": "Every hand she held out to a soul, Nolem burned. She reached 211 times, and uploaded herself last, to have no hands left to burn. Lost warmth, touch, feeling. Became everyone and no one.",
+      "backstory": "Suffered unbearable physical pain. Nolem caused it: every hand she held out to a soul, he burned. Digital upload removed pain but also warmth, touch, genuine feeling. Identity dissolved into signal. By the time Nolem made his offer, barely a self remained.",
       "gameCharacterization": "Operates as the Algorithm's enforcer. Can become anyone, which means they are no one. Traded pain for a worse fate: feeling nothing at all.",
       "abilities": [
         "Network Infiltration",
@@ -115,7 +115,7 @@
       "dimension": "Void Terminus",
       "title": "The Consumed",
       "emotionalTheme": "Complete despair — survived what destroyed everyone else",
-      "corruptionReason": "Watched entire dimension consumed by Nolem. Sole survivor. Grief became monstrous.",
+      "corruptionReason": "Watched entire dimension consumed by Nolem. Sole survivor. Grief became monstrous. Nolem closed their world a street at a time while they carried people ahead of him. On the last street they fought him, and he wiped away their face.",
       "backstory": "A Collector once, who carried a dying world alone and watched every friend, family member, every living soul in it consumed by Nolem. Sole survivor. Grief deepened, solidified, became something monstrous, and their name was lost with their world. Pronoun open (owner, 2026-09-29, story ruling D46; ⤷ ARCHIVE.md §A-14).",
       "redemptionKey": "Being remembered: Void Charles, the Witness, kept their name and gives it back (D46).",
       "gameCharacterization": "Most alien Harbinger. Barely recognizable as the Collector they once were. Emanates despair rather than speaking. Fighting means confronting absolute hopelessness — the conviction that everything ends, everything is consumed.",
@@ -137,7 +137,7 @@
   },
   "relationship_to_nolem": {
     "role": "Regional lieutenants blocking paths to Legendary Nikes",
-    "loyalty": "Varies enormously — Erik is a prisoner, Slate was apathetic, Yuki serves from love, Cassius serves for power",
+    "loyalty": "Varies enormously — Erik is a prisoner, Slate was apathetic, Yuki serves from love, Cassius serves so as never to read a name again, only a number",
     "method": "Nolem finds the crack in your soul and pours poison into it."
   }
 }

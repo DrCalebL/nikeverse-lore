@@ -26,13 +26,13 @@
         "title": "The Senator",
         "description": "Trained Cassius, watched him fall. Now navigates the corrupted political landscape to protect what remains.",
         "wisdom": "Power without connection is just ambition",
-        "backstory": "Once the greatest teacher in the Colosseum. His best student Cassius betrayed everything for Nolem's power. That failure defines him."
+        "backstory": "Once the greatest teacher in the Colosseum. His best student, Cassius, went over to Nolem, and he has never been told why. He takes it as his own failure."
     },
     "legendaryNike": {
         "name": "Gladiator Nike",
         "title": "The Eternal Champion",
         "description": "Leader and General of the Five Champions during Comic Book 1. His identity has collapsed entirely into combat \u2014 fighting is all he knows, all he remembers.",
-        "corruptionReason": "Identity beyond purpose \u2014 fighting is all he has left",
+        "corruptionReason": "made to kill a friend in a sealed helmet, then beaten; he signed to forget",
         "abilities": [
             "Gladius Mastery",
             "Shield Wall",
@@ -43,9 +43,9 @@
     "harbinger": {
         "name": "Cassius",
         "title": "The Fallen Student",
-        "emotionalTheme": "Ambition that consumed loyalty",
-        "corruptionReason": "Colosseum Charles's best student. Ambition outgrew bonds. Sacrificed every relationship for power.",
-        "description": "Brilliant, charismatic, driven \u2014 but hollow. The tragedy: he was talented enough to be great without Nolem. Still craves his teacher's approval."
+        "emotionalTheme": "Loyalty broken on purpose, until only ambition was left",
+        "corruptionReason": "Colosseum Charles's best student. He held a gate for his teacher and Nolem broke him on it. Then he was asked each evening for one name, or two people would go. He wrote his own, and it was crossed out. On the twelfth night he wrote someone else's. His ambition is where Nolem cut.",
+        "description": "Brilliant, charismatic, driven \u2014 and broken by Nolem on a gate he was holding for his teacher. The tragedy: he was talented enough to be great without him. Still craves his teacher's approval."
     },
     "act2Legendaries": [
         {
