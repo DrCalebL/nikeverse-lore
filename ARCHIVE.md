@@ -854,3 +854,15 @@ then, to the whole text, *"Yes, approve it"* (build repo `docs/design/story/nole
 yes as it's the same Viking"*.
 
 **Why:** the old causes read as the Legendaries and Harbingers giving up. The reason words stay, as where he cut, never why they fell.
+
+## A-23 · Melon's head-start fixed at zero (archived 2026-12-26)
+
+**Was** (`characters/legendary-nikes/index.json`; `dimensions/nolem-maw.json` said the same in short):
+
+> a WILD-TYPE Window-tier Legendary, two-phase, with his HP head-start FIXED AT ZERO because there is no numbing to strip (a one-line exception, not a third type)
+
+**Now:** hits move his bar as they do any wild's; the reason is deliberately left unsaid (`CANON.md` §5.3).
+
+**Ruling:** owner, 2026-12-26: *"Same as the others"*, then *"Leave it unexplained"*.
+
+**Why:** one rule for every wild. He still refused the numbing and carries no dust.
