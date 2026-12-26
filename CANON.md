@@ -1431,9 +1431,7 @@ is never the voice that did the striking.
 > lose a wild is to drive its HP to **zero** — the knockout, already priced by §5.2 (*a soul only defeated slips back
 > into the corruption and roams still lost*). **§5.1 is untouched and its words stand verbatim** — *"a soul opens
 > only to calm and closes against injury"*: the injury that closes the door is the zero-HP defeat, never the blows to
-> the film along the way; the soul is reached on the parallel soothe track, and a weapon never touches it. ⚠ **One
-> exception (owner, 2026-12-26):** Melon wears no corruption, yet hits move his bar as they do any wild's; the reason is
-> deliberately left unsaid. This
+> the film along the way; the soul is reached on the parallel soothe track, and a weapon never touches it. This
 > **retires the old −0.2 harm recoil** (a build-side meter penalty, `GAME_SPEC.md` §4.5.1) as the last vestige of the
 > deleted whittle model. ⚠ **SCOPE: UNIVERSAL (owner, 2026-08-15) — wild AND Corrupted.** A Corrupted Nike's
 > deliberate wall is no exception: harming it while HP remains costs the catch nothing either, and the old
@@ -1442,6 +1440,8 @@ is never the voice that did the striking.
 > mid-reach strike penalty: the strike that *"puts a soul back under"* is the **overshoot to zero HP** — the
 > defeat (§5.2), at every tier — never a blow to the film along the way. (The §4.6 damage-void still stops a
 > non-reacher from landing a hit at all — a KO-shield for the shared boss, not a penalty.)
+> ⚠ **One exception (owner, 2026-12-26):** Melon wears no corruption, yet hits move his bar as they do any wild's; the
+> reason is deliberately left unsaid.
 >
 > **THE PROHIBITION still binds** (above): that HP damage mechanically cleanses does **not** license any voice to
 > tell a Nike the hurting was for its own good. The mechanic cleanses; the story never calls it kindness.

@@ -845,6 +845,10 @@ Legendary of the story keeps its rotation. This is a plain reversal for any wild
 
 > Erik, once like a son to Frostfall's elder Bjorn, was corrupted trying to negotiate for his people's safety. (Already replaced elsewhere on 2026-09-29, §A-14; this copy was missed.)
 
+**Was** (`characters/legendary-nikes/index.json`, Cyberpunk Nike; added after review):
+
+> Echo, the Harbinger who uploaded their consciousness to escape pain, serves as his enforcer.
+
 **Now:** Nolem beat nine Legendaries himself before he offered anything, and each carries one lasting mark; none of the six
 regional Harbingers gave up; he is seen twice, silent, before Void Terminus; what he does is brutal and what he says is quiet.
 (`CANON.md` §1.5 items 2 and 4, §1.6 items 12 and 33, §3.1, §5.3; `singulars/nolem.json`; `timeline/`; the character and dimension files.)
