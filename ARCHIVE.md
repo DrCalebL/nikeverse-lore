@@ -870,3 +870,19 @@ yes as it's the same Viking"*.
 **Ruling:** owner, 2026-12-26: *"Same as the others"*, then *"Leave it unexplained"*.
 
 **Why:** one rule for every wild. He still refused the numbing and carries no dust.
+
+## A-24 · Colossal Nike's dust crust, and the violet shell (archived 2026-12-27)
+
+**Was** (`CANON.md` §5.3):
+
+> Never bulked: Melon, Elbonzys, OG Nike, wild Legendaries and Colossal Nike, whose dust shows as a crust.
+
+> The look (a shimmering violet shell on the held Nike that never resolves into a shape, and the notice beat replayed for each newcomer)
+
+**Now:** a Corrupted Nike's dust shows as a dark purple energy wave, Colossal Nike's included. The purple crust belongs to a Harbinger
+and to the Nike it is embodying, with the spiral on the chest (`CANON.md` §5.3).
+
+**Ruling:** owner, 2026-12-27: *"Why would colossal Nike have a crust. Keep it standardised to dust if it's wild"*, and *"Corrupted gets
+dust. Harbingers get crust"*.
+
+**Why:** one look for every Corrupted Nike, and a different one for a Harbinger, so the two are told apart.

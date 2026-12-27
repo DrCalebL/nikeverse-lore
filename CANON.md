@@ -882,7 +882,7 @@ Each Nike species has a natural body size that follows its name and traits. Size
 can be very strong, and a huge one can be weak. Each form is sized by its own name and traits, so a later evolved form may be
 smaller than the earlier one (owner, 2026-12-20, *"Yes decision 1"*; for example a form that condenses into something smaller and
 more dangerous), and some species are naturally huge, up to building size for the largest kinds. The one thing that makes a Nike larger than its
-species is a Corrupted Nike's dust shell (§5.3), and the soul inside never grows.
+species is a Corrupted Nike's dust (§5.3), and the soul inside never grows.
 
 **Who may be big, and how big a bonded Nike is (owner, 2026-12-20 and 2026-12-21).** Any rarity may be Tiny to Huge, by name and traits. Only Legendaries and story set pieces may be Giant or Colossal (*"Yes sure"*; *"Only legendaries can become colossal or giant, but not necessarily mean all legendaries are"*), and a Legendary may be any size from Tiny up. A bonded Nike is more compact, and so is any Nike a Collector embodies: at most Large, about 2 to 3.2 m, so a Huge, Giant or Colossal species is Large once bonded or embodied; a Nike shows its full species size only in wild and Corrupted encounters and in set pieces, and there is no Full Form. A Nike that carries someone draws in close around them, and a bonded one keeps that shape. The wild stand their kind's size. At the first embody the body settles in close around the Collector; it is shown, never narrated. A Nike held by a Harbinger follows the Corrupted size rule (§5.3), never this cap. Collectors walk through towns and houses as themselves (owner, 2026-12-22; supersedes 2026-12-21 for towns and houses): at a town's edge the Nike they embody steps back and the Collector goes in, and the Nike returns with the first blow outside. The Farm and the wild stay open to embodied Nikes, and a town under attack in the story allows them for that fight.
 
@@ -1329,14 +1329,20 @@ is never the voice that did the striking.
 > - ⚠ AMENDED (owner, 2026-12-20, *"yes to 2x dust rule"*) — **One bulk rule.** The bulk is at most twice the Nike's natural
 > height, reached with eight or more warm Collectors near and less with fewer. It shrinks as the dust is stripped and is the natural
 > size at the waking. It only enlarges the target, never the reach, and a Harbinger never counts toward the growth. Never bulked:
-> Melon, Elbonzys, OG Nike, wild Legendaries and Colossal Nike, whose dust shows as a crust. The *"up to building size in a big
+> Melon, Elbonzys, OG Nike, wild Legendaries and Colossal Nike. (His crust: `ARCHIVE.md` §A-24.) The *"up to building size in a big
 > group fight"* above is refined: a Nike is building-sized by its own kind, up to building size for the largest kinds (§2.5).
+> - ⚠ AMENDED (owner, 2026-12-27) — **Corrupted gets dust; Harbingers get crust.** Owner: *"Corrupted gets dust. Harbingers get
+>   crust"*. A Corrupted Nike's dust shows as a dark purple energy wave around it, never a crust, and Colossal Nike's is the
+>   same (*"Keep it standardised to dust if it's wild"*). A Harbinger is a person with a purple crust and a marker on the chest,
+>   the spiral descending into darkness; the Nike a Harbinger is embodying has the same crust and the same marker. The crust on
+>   the person does not make them corrupted: a Harbinger is still *converted, never corrupted* (§3.1). The thin film on a wild
+>   soul is unchanged.
 > - ⚠ AMENDED (owner, 2026-11-29) — **The axis is unchanged.** *"Its axis is the CORRUPTION LEVEL — never rarity"*
 >   (above) stands: clinging is grip, not depth, so a great soul carries no more corruption than any other wild.
 > - ⚠ AMENDED (owner, 2026-11-29) — **Still no motive.** *"No motive, no knowing and no intent"* (the 2026-11-27 block
 >   below) still binds the wall, and the simile gives the dust none.
 > - ⚠ AMENDED (owner, 2026-11-29) — **A Harbinger's fight stays set apart** from a wild great soul's by the deliberate
->   wall, the violet shell, the person who brings the Nike, and the kin rule (the 2026-11-20 and 2026-11-27 blocks
+>   wall, the purple crust and the marker on the chest, the person who brings the Nike, and the kin rule (the 2026-11-20 and 2026-11-27 blocks
 >   below).
 >
 > **The film RESISTS its own removal — and that resistance is why a wild fights back.** The numbing is not inert.
@@ -1484,8 +1490,8 @@ is never the voice that did the striking.
 > **What stays dark.** The wall is given no motive, no knowing and no intent, and none may be written: the canon says
 > only that it wakes. Nothing is told of how the wall was laid or how it wakes beyond this. There is no new line for
 > Nolem (*"Nearly."* stays his only approved line and is not used here), no word on screen, no sigil, and Nolem is
-> never shown there. The look (a shimmering violet shell on the held Nike that never resolves into a shape, and the
-> notice beat replayed for each newcomer): `Nikeverse-mmo-rpg-from-scratch/docs/design/GAME_SPEC.md` §4.10.1.
+> never shown there. The look (a purple crust and the spiral on the chest of the Nike the Harbinger is embodying, owner
+> 2026-12-27; the older violet shell: `ARCHIVE.md` §A-24; and the notice beat replayed for each newcomer): `Nikeverse-mmo-rpg-from-scratch/docs/design/GAME_SPEC.md` §4.10.1.
 >
 > **⚠ AMENDED (owner, 2026-11-29). THIS COVERS EVERY CORRUPTED NIKE — THE FIVE REGION ANCHOR CORRUPTED NIKES (NINJA, VIKING, NIKE TYSON, GLADIATOR, CYBERPUNK) INCLUDED.** Owner,
 > verbatim: *"Yes the any corrupted Nike including four anchors gets stronger with more people"*. The waking above is not
