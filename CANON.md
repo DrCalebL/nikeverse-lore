@@ -1338,6 +1338,11 @@ is never the voice that did the striking.
 >   same crust and the same marker. LEAD'S READINGS, not his words: the marker is the faction's spiral; the crust on the person is
 >   not the wall and not dust, never wakes, and does not make them corrupted (*converted, never corrupted*, §3.1); Colossal Nike
 >   still never bulks.
+> - ⚠ AMENDED (owner, 2026-12-27) — **Everything carries a little dust in the skin, and that is why Collectors battle: to remove
+>   it.** Owner: *"even our embodied Nike also has a bit of dust. Because everything is covered by a little bit of dust in the
+>   skin."* It is not seen on a wild Nike at rest (this replaces *"Wild get light dust"* above). A blow that really touches a
+>   Nike, whether a wild, another Collector's or one's own, strips a very faint wisp of purple dust off it. LEAD'S READING:
+>   Melon, Elbonzys and OG Nike still carry none.
 > - ⚠ AMENDED (owner, 2026-11-29) — **The axis is unchanged.** *"Its axis is the CORRUPTION LEVEL — never rarity"*
 >   (above) stands: clinging is grip, not depth, so a great soul carries no more corruption than any other wild.
 > - ⚠ AMENDED (owner, 2026-11-29) — **Still no motive.** *"No motive, no knowing and no intent"* (the 2026-11-27 block

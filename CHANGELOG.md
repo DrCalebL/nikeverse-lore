@@ -1,5 +1,9 @@
 # NIKEVERSE LORE ↔ GAME RECONCILIATION — CHANGELOG
 
+## A little dust in every skin, and each blow strips some
+
+**Owner rulings (Tier 0), 2026-12-27**, dictated in the fitness game's session: *"the purple dust doesn't actually need to be seen on a wild Nike, because that's just annoying"*; *"even our embodied Nike also has a bit of dust. Because everything is covered by a little bit of dust in the skin"*; when a Nike *"gets contacted by an attack, then you might see a very faint. Purple dust strip off."* `CANON.md` §5.3 gains one bullet. Replaces *"Wild get light dust"* of the same day. Not built in the MMO.
+
 ## Corrupted gets dust, Harbingers get crust and the spiral on the chest
 
 **Owner rulings (Tier 0), 2026-12-27**, in the lead's chat: *"Harbingers are just people with the purple crust as well and with an extra marker on their chest"*; *"harbinger held Nikes have a purple crust and also have the marker on their chest too when they embody their Nikes"*; *"Why would colossal Nike have a crust. Keep it standardised to dust if it's wild"*; *"Corrupted gets dust. Harbingers get crust"*; earlier that day, *"like a dark purple energy wave around the corrupted Nike"*. Then *"1 keep both"* (the chest marker and the one above the health bar) and *"Harbinger should also have marker above health bar"*. LEAD'S READING: the marker is the faction's symbol, the spiral. `CANON.md` §2.5 and §5.3, `factions/index.json`, `ARCHIVE.md` §A-24, `GAME_DELTAS.md` L13. Only the marker above the bar is built.
