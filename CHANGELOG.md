@@ -1,5 +1,9 @@
 # NIKEVERSE LORE ↔ GAME RECONCILIATION — CHANGELOG
 
+## The purple light in corrupted eyes and crystals is stolen light
+
+**Owner ruling (Tier 0), 2026-12-27**, in the lead's chat: *"maybe add like purple eye glow like the energy oozing out of their eyes"*, then *"1 yes"* to the lead's reason for it. `CANON.md` §5.3 gains one amendment. Corruption still absorbs light; the light it took now shows, cold and purple, in the eyes and crystals of the bodies it holds, and goes out at the knockout or the freeing. The FINISH is unchanged: that body stays dark, because its light is lost.
+
 ## A little dust in every skin, and each blow strips some
 
 **Owner rulings (Tier 0), 2026-12-27**, dictated in the fitness game's session: *"the purple dust doesn't actually need to be seen on a wild Nike, because that's just annoying"*; *"even our embodied Nike also has a bit of dust. Because everything is covered by a little bit of dust in the skin"*; when a Nike *"gets contacted by an attack, then you might see a very faint. Purple dust strip off."* `CANON.md` §5.3 gains one bullet, tied to the Triforce's Corruption Discharge (owner: *"There's a name for it"*). Replaces *"Wild get light dust"* of the same day. Not built in the MMO.

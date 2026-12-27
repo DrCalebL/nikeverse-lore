@@ -1339,6 +1339,11 @@ is never the voice that did the striking.
 >   crystals"*); when that Nike is knocked out they go dull, crack and fall off (owner, the same day). LEAD'S READINGS, not his words: the marker is the faction's spiral; the crust on the person is
 >   not the wall and not dust, never wakes, and does not make them corrupted (*converted, never corrupted*, §3.1); Colossal Nike
 >   still never bulks.
+> - ⚠ AMENDED (owner, 2026-12-27) — **The purple light is stolen light.** Corruption absorbs a soul's light (it still does). In
+>   the bodies it holds, that light does not vanish: it sits cold and purple in the crystals and leaks from the eyes. It shows in a
+>   Corrupted Nike's eyes, and in the eyes and crystals of a Harbinger and the Nike a Harbinger is embodying, and nowhere else;
+>   warm light is still only life. When that Nike is knocked out or freed the purple goes out, and its own warm light returns.
+>   Owner: *"purple eye glow like the energy oozing out of their eyes"*; *"1 yes"* to the stolen light.
 > - ⚠ AMENDED (owner, 2026-12-27) — **Everything carries a little dust in the skin, and that is why Collectors battle: to remove
 >   it.** Owner: *"even our embodied Nike also has a bit of dust. Because everything is covered by a little bit of dust in the
 >   skin."* It is not seen on a wild Nike at rest (this replaces *"Wild get light dust"* above). A blow that really touches a
