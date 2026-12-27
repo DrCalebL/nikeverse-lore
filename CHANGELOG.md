@@ -2,7 +2,7 @@
 
 ## The purple light in corrupted eyes and crystals is stolen light
 
-**Owner ruling (Tier 0), 2026-12-27**, in the lead's chat: *"maybe add like purple eye glow like the energy oozing out of their eyes"*, then *"1 yes"* to the lead's reason for it. `CANON.md` §5.3 gains one amendment. Corruption still absorbs light; the light it took now shows, cold and purple, in a corrupted body's eyes and crystals, and goes out at the knockout or the waking. LEAD'S READINGS are marked there: which bodies, that a knockout is no waking, and that this is neither First Light nor a purple Nike's own colour. The FINISH is unchanged: that body is dark. Open: whose light a Harbinger carries. Not built.
+**Owner ruling (Tier 0), 2026-12-27**, in the lead's chat: *"maybe add like purple eye glow like the energy oozing out of their eyes"*, then *"1 yes"* to the lead's reason for it. `CANON.md` §5.3 gains one amendment. Corruption still absorbs light; the light it took now shows, cold and purple, in a corrupted body's eyes and crystals, and goes out at the knockout, which leaves the Nike dull; its own warm light returns only when it is woken. A Harbinger's purple light is their own, given up when they joined Nolem, and returns if they turn back (*"yes to all"*). LEAD'S READINGS are marked there: which bodies, that a knockout is no waking, and that this is neither First Light nor a purple Nike's own colour. The FINISH is unchanged: that body is dark. Not built.
 
 ## A little dust in every skin, and each blow strips some
 
