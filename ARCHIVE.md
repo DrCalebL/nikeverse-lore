@@ -879,10 +879,12 @@ yes as it's the same Viking"*.
 
 > The look (a shimmering violet shell on the held Nike that never resolves into a shape, and the notice beat replayed for each newcomer)
 
-**Now:** a Corrupted Nike's dust shows as a dark purple energy wave, Colossal Nike's included. The purple crust belongs to a Harbinger
+> A Harbinger's fight stays set apart from a wild great soul's by the deliberate wall, the violet shell, the person who brings the Nike, and the kin rule
+
+**Now:** a Corrupted Nike met on its own shows its dust as a dark purple energy wave, Colossal Nike's included. The purple crust belongs to a Harbinger
 and to the Nike it is embodying, with the spiral on the chest (`CANON.md` §5.3).
 
 **Ruling:** owner, 2026-12-27: *"Why would colossal Nike have a crust. Keep it standardised to dust if it's wild"*, and *"Corrupted gets
 dust. Harbingers get crust"*.
 
-**Why:** one look for every Corrupted Nike, and a different one for a Harbinger, so the two are told apart.
+**Why:** he wants the dust standardised. LEAD'S READING: it also tells a Harbinger's side from a Corrupted Nike met on its own.

@@ -2,7 +2,7 @@
 
 ## Corrupted gets dust, Harbingers get crust and the spiral on the chest
 
-**Owner rulings (Tier 0), 2026-12-27**, in the lead's chat: *"Harbingers are just people with the purple crust as well and with an extra marker on their chest"*; *"harbinger held Nikes have a purple crust and also have the marker on their chest too when they embody their Nikes"*; *"Why would colossal Nike have a crust. Keep it standardised to dust if it's wild"*; *"Corrupted gets dust. Harbingers get crust"*; earlier that day, *"like a dark purple energy wave around the corrupted Nike"*. The marker is the faction's symbol, the spiral (confirmed the same day, *"keep both"*: the chest and above the health bar). `CANON.md` §2.5 and §5.3, `factions/index.json`, `ARCHIVE.md` §A-24, `GAME_DELTAS.md` L13. Not built in any game yet.
+**Owner rulings (Tier 0), 2026-12-27**, in the lead's chat: *"Harbingers are just people with the purple crust as well and with an extra marker on their chest"*; *"harbinger held Nikes have a purple crust and also have the marker on their chest too when they embody their Nikes"*; *"Why would colossal Nike have a crust. Keep it standardised to dust if it's wild"*; *"Corrupted gets dust. Harbingers get crust"*; earlier that day, *"like a dark purple energy wave around the corrupted Nike"*. Then *"1 keep both"* (the chest marker and the one above the health bar) and *"Harbinger should also have marker above health bar"*. LEAD'S READING: the marker is the faction's symbol, the spiral. `CANON.md` §2.5 and §5.3, `factions/index.json`, `ARCHIVE.md` §A-24, `GAME_DELTAS.md` L13. Only the marker above the bar is built.
 
 ## Hits move Melon's bar like any wild's; why is left unsaid
 
