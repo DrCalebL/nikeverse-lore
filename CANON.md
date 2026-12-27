@@ -1339,11 +1339,15 @@ is never the voice that did the striking.
 >   crystals"*); when that Nike is knocked out they go dull, crack and fall off (owner, the same day). LEAD'S READINGS, not his words: the marker is the faction's spiral; the crust on the person is
 >   not the wall and not dust, never wakes, and does not make them corrupted (*converted, never corrupted*, §3.1); Colossal Nike
 >   still never bulks.
-> - ⚠ AMENDED (owner, 2026-12-27) — **The purple light is stolen light.** Corruption absorbs a soul's light (it still does). In
->   the bodies it holds, that light does not vanish: it sits cold and purple in the crystals and leaks from the eyes. It shows in a
->   Corrupted Nike's eyes, and in the eyes and crystals of a Harbinger and the Nike a Harbinger is embodying, and nowhere else;
->   warm light is still only life. When that Nike is knocked out or freed the purple goes out, and its own warm light returns.
->   Owner: *"purple eye glow like the energy oozing out of their eyes"*; *"1 yes"* to the stolen light.
+> - ⚠ AMENDED (owner, 2026-12-27) — **The purple light is stolen light.** Warm light is life. Corruption absorbs a soul's light,
+>   and that light does not vanish: it shows cold and purple in a corrupted body's eyes and crystals, and nowhere else. When that
+>   Nike is knocked out or woken the purple goes out, and its own warm light returns. Owner: *"purple eye glow like the energy
+>   oozing out of their eyes"*; *"1 yes"* to the stolen light. LEAD'S READINGS, not his words: "a corrupted body" is a Corrupted
+>   Nike (its eyes; it has no crystals), and a Harbinger and the Nike a Harbinger is embodying (eyes and crystals), and a Harbinger
+>   is still converted, never corrupted (§3.1); a knockout is no waking, so a soul that slips back into the corruption (§5.2) shows
+>   the purple again; the warm light is every soul's own, not the rare First Light (§2.4); a Nike whose own colours are purple
+>   shows no stolen light. NOT YET SAID: whose light a Harbinger carries, and whether the warm light shows at a plain knockout.
+>   How the crystals look when lit is not approved yet.
 > - ⚠ AMENDED (owner, 2026-12-27) — **Everything carries a little dust in the skin, and that is why Collectors battle: to remove
 >   it.** Owner: *"even our embodied Nike also has a bit of dust. Because everything is covered by a little bit of dust in the
 >   skin."* It is not seen on a wild Nike at rest (this replaces *"Wild get light dust"* above). A blow that really touches a
