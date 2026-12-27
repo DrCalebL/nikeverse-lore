@@ -1335,7 +1335,8 @@ is never the voice that did the striking.
 >   purple energy wave and harbinger embodied purple crust and chest marker"*. A Corrupted Nike met on its own shows its dust as a
 >   dark purple energy wave around it, never a crust, and Colossal Nike's is the same (*"Keep it standardised to dust if it's
 >   wild"*). A Harbinger is a person with a purple crust and a marker on the chest, and the Nike a Harbinger is embodying has the
->   same crust and the same marker. LEAD'S READINGS, not his words: the marker is the faction's spiral; the crust on the person is
+>   same crust and the same marker. The crust is dark violet crystals over the whole outside of the body (*"Almost like toxic purple
+>   crystals"*); when that Nike is knocked out they go dull, crack and fall off (owner, the same day). LEAD'S READINGS, not his words: the marker is the faction's spiral; the crust on the person is
 >   not the wall and not dust, never wakes, and does not make them corrupted (*converted, never corrupted*, §3.1); Colossal Nike
 >   still never bulks.
 > - ⚠ AMENDED (owner, 2026-12-27) — **Everything carries a little dust in the skin, and that is why Collectors battle: to remove
