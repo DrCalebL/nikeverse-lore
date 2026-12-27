@@ -1347,7 +1347,7 @@ is never the voice that did the striking.
 >   Nike (its eyes; it has no crystals), and a Harbinger and the Nike a Harbinger is embodying (eyes and crystals), and a Harbinger
 >   is still converted, never corrupted (§3.1); a knockout is no waking, so a soul that slips back into the corruption (§5.2) shows
 >   the purple again; the warm light is every soul's own, not the rare First Light (§2.4); a Nike whose own colours are purple
->   shows no stolen light. How the crystals look when lit is not approved yet.
+>   shows no stolen light. The look with lit crystals was approved on 2026-12-28.
 > - ⚠ AMENDED (owner, 2026-12-27) — **Everything carries a little dust in the skin, and that is why Collectors battle: to remove
 >   it.** Owner: *"even our embodied Nike also has a bit of dust. Because everything is covered by a little bit of dust in the
 >   skin."* It is not seen on a wild Nike at rest (this replaces *"Wild get light dust"* above). A blow that really touches a
