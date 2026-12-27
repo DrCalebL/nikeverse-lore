@@ -1342,7 +1342,8 @@ is never the voice that did the striking.
 >   it.** Owner: *"even our embodied Nike also has a bit of dust. Because everything is covered by a little bit of dust in the
 >   skin."* It is not seen on a wild Nike at rest (this replaces *"Wild get light dust"* above). A blow that really touches a
 >   Nike, whether a wild, another Collector's or one's own, strips a very faint wisp of purple dust off it. LEAD'S READING:
->   Melon, Elbonzys and OG Nike still carry none.
+>   Melon, Elbonzys and OG Nike still carry none. This is the Triforce's **Corruption Discharge** (§1.6, item 11; `characters/
+>   collectors-journey.json`) made visible, not a new reason to battle; its other two reasons stand.
 > - ⚠ AMENDED (owner, 2026-11-29) — **The axis is unchanged.** *"Its axis is the CORRUPTION LEVEL — never rarity"*
 >   (above) stands: clinging is grip, not depth, so a great soul carries no more corruption than any other wild.
 > - ⚠ AMENDED (owner, 2026-11-29) — **Still no motive.** *"No motive, no knowing and no intent"* (the 2026-11-27 block

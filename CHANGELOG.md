@@ -2,7 +2,7 @@
 
 ## A little dust in every skin, and each blow strips some
 
-**Owner rulings (Tier 0), 2026-12-27**, dictated in the fitness game's session: *"the purple dust doesn't actually need to be seen on a wild Nike, because that's just annoying"*; *"even our embodied Nike also has a bit of dust. Because everything is covered by a little bit of dust in the skin"*; when a Nike *"gets contacted by an attack, then you might see a very faint. Purple dust strip off."* `CANON.md` §5.3 gains one bullet. Replaces *"Wild get light dust"* of the same day. Not built in the MMO.
+**Owner rulings (Tier 0), 2026-12-27**, dictated in the fitness game's session: *"the purple dust doesn't actually need to be seen on a wild Nike, because that's just annoying"*; *"even our embodied Nike also has a bit of dust. Because everything is covered by a little bit of dust in the skin"*; when a Nike *"gets contacted by an attack, then you might see a very faint. Purple dust strip off."* `CANON.md` §5.3 gains one bullet, tied to the Triforce's Corruption Discharge (owner: *"There's a name for it"*). Replaces *"Wild get light dust"* of the same day. Not built in the MMO.
 
 ## Corrupted gets dust, Harbingers get crust and the spiral on the chest
 
